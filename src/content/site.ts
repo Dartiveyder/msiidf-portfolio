@@ -121,6 +121,14 @@ const projectsMeta: ProjectMeta[] = [
     externalUrl: "https://ecosun-energia.vercel.app",
   },
   {
+    slug: "atelie-cumaru",
+    category: "sites",
+    icon: "🪵",
+    image: "/assets/cumaru-cover.png",
+    tools: ["Claude", "Claude Code", "Next.js", "Vercel"],
+    externalUrl: "https://atelie-cumaru.vercel.app",
+  },
+  {
     slug: "msiidf",
     category: "produtos",
     icon: "/assets/msiidf-icon.png",
@@ -662,6 +670,88 @@ Essa forma de trabalhar, desenhando direto em código e vendo o resultado ao viv
 ## Próximos passos
 
 Como evolução, caberia validar o simulador com usuários reais para calibrar as faixas de consumo e os textos de feedback, e testar a página num cenário real de tráfego pago, já que hoje ela existe como exercício conceitual de design e direção de interação, não como produto validado em mercado.`,
+      },
+    },
+    "atelie-cumaru": {
+      name: "Ateliê Cumaru",
+      title: "Site de portfólio para ateliê de arquitetura",
+      summary: "Site institucional para um ateliê fictício de arquitetura residencial, com sistema de tokens de cor e tipografia definido antes de qualquer linha de código.",
+      description:
+        "Site de portfólio para a Cumaru, ateliê fictício de arquitetura residencial e design de interiores. O projeto começou pelos tokens de cor e tipografia, passou por uma etapa de design no canvas do Claude e foi implementado em Next.js e TypeScript pelo Claude Code, com QA de acessibilidade antes de publicar.",
+      tags: ["Design System", "Tipografia", "Arquitetura"],
+      imageAlt: "Tela inicial do site da Ateliê Cumaru, com a marca CUMARU em tipografia grande e a frase de abertura do site",
+      caseStudy: {
+        heroSubtitle: "Site de portfólio para um ateliê fictício de arquitetura residencial",
+        role: "UI/UX Designer",
+        type: "Projeto autoral · Site de portfólio para ateliê de arquitetura",
+        skills: ["Design system e tokens", "Tipografia editorial", "Direção de interação com IA", "QA de acessibilidade"],
+        problem:
+          "Site de ateliê de arquitetura pequeno tem um risco específico: ou fica parecido com portal de imobiliária, com grade de fotos e preço, ou fica barulhento demais, tentando parecer uma agência grande. Nenhum dos dois combina com um ateliê que entrega poucas casas por ano, com tempo para cada detalhe.\n\nO desafio autoral era resolver isso com calma visual de verdade: uma identidade construída a partir de uma paleta curta e nomeada, de uma escala de tipografia editorial, e não de componentes genéricos de template.",
+        solution:
+          "A solução começou antes de qualquer tela: um sistema de tokens de cor e tipografia, com nomes claros para cada cor e cada tamanho de texto, pensado para se repetir sem variação em oito estudos de caso e cinco páginas diferentes. Esse sistema foi refinado no canvas de design do Claude, onde cada página (início, projetos, projeto, sobre, contato) ganhou sua composição e seu comportamento de rolagem antes de qualquer código de produção.\n\nA implementação final em Next.js e TypeScript seguiu o mesmo sistema de tokens à risca, e passou por uma rodada de QA de acessibilidade e responsividade antes de ir ao ar, corrigindo os pontos em que o design, sozinho, não tinha previsto telas mais baixas ou leitores de tela.",
+        impact: [
+          {
+            value: "12",
+            label: "Tokens de cor nomeados",
+            description: "Uma paleta curta (fundo, tinta, verde, dourado e variações) aplicada em todo o site, sem nenhuma cor solta fora do sistema.",
+          },
+          {
+            value: "2",
+            label: "Achados altos corrigidos",
+            description: "O QA de acessibilidade apontou 2 problemas altos de legibilidade antes de publicar; os dois foram corrigidos e retestados.",
+          },
+          {
+            value: "5",
+            label: "Rotas publicadas",
+            description: "Início, projetos, projeto, sobre e contato, com os oito estudos de caso guardados como dado, não como página solta.",
+          },
+        ],
+        body: `## Contexto
+
+Ateliê Cumaru é um projeto autoral e conceitual: um estúdio fictício de arquitetura residencial e design de interiores, fundado em 2014 por duas arquitetas, com poucos projetos por ano e atenção a cada detalhe. O site precisava transmitir esse ritmo mais lento só pela forma como o conteúdo aparece na tela.
+
+## A tela inicial
+
+A primeira tela mostra a marca CUMARU em tipografia grande o bastante para ocupar a largura inteira da página, seguida de uma frase curta de posicionamento e um bloco de contexto (cidade, tipo de atuação). O objetivo era que a primeira impressão já comunicasse escala editorial, não um banner de imobiliária.
+
+![Tela inicial do site da Ateliê Cumaru, com a marca CUMARU em tipografia grande e a frase de abertura do site](/assets/cumaru-cover.png)
+
+## Do Figma aos tokens
+
+Antes de desenhar qualquer página, o sistema de cor e tipografia foi definido como tokens nomeados, para que toda decisão de cor ou tamanho de texto no site puxasse de um conjunto fechado, em vez de valores soltos repetidos tela por tela.
+
+Cores nomeadas:
+- \`bg\` e \`bg2\`: dois tons de bege claro, para o fundo principal e para painéis internos (como o menu).
+- \`card\`: branco levemente quente, para o fundo dos cartões de projeto.
+- \`ink\` e \`ink2\`: um quase-preto esverdeado para texto principal, e um verde-acinzentado para texto secundário.
+- \`mute\` e \`faint\`: dois tons neutros para texto apagado e estados inativos.
+- \`green\` e \`green-h\`: o verde de marca e sua variação mais escura, usada no hover.
+- \`gold\` e \`goldt\`: o dourado de destaque, e uma variação mais escura reservada para contraste de foco e acessibilidade.
+- \`line\`: uma linha divisória quase transparente, para separar seções sem desenhar bordas pesadas.
+
+Tipografia, numa escala de seis passos, do maior para o menor: \`giant\` (a marca CUMARU e títulos de abertura), \`h1\`, \`h2\`, \`h3\`, \`lead\` (parágrafos de destaque) e \`body\` (texto corrido), além de \`small\` e \`eyebrow\` para rótulos. Toda a escala usa a fonte Instrument Sans como primária, com Inter Tight como alternativa.
+
+## Do Claude Design ao Claude Code
+
+Com os tokens definidos, cada página foi desenhada no canvas de design do Claude: início, lista de projetos com filtro e alternância entre galeria e lista, página de projeto com ficha técnica e comparador de antes e depois, sobre e contato. Essa etapa decidiu o comportamento de cada tela (o que anima, o que fica fixo na rolagem, o que muda no celular) antes de qualquer código de produção.
+
+![Página de projetos da Ateliê Cumaru, com filtros por categoria e alternância entre galeria e lista](/assets/cumaru-projetos.png)
+
+A implementação em Next.js e TypeScript pelo Claude Code seguiu os mesmos tokens à risca: uma rota por página, os oito projetos como um arquivo de dados em vez de telas soltas, e os mesmos nomes de cor e tipografia usados consistentemente em cada componente.
+
+![Página de projeto da Ateliê Cumaru, com título, resumo e foto do ambiente interno](/assets/cumaru-projeto-detalhe.png)
+
+![Página Sobre da Ateliê Cumaru, com o texto de posicionamento do ateliê e foto da equipe](/assets/cumaru-sobre.png)
+
+## QA antes de publicar
+
+Antes de ir ao ar, o site passou por uma rodada de QA dedicada: navegação por mouse, roda, toque emulado e teclado, nas cinco rotas e nos oito projetos. O resultado apontou 2 problemas altos de legibilidade (um cabeçalho que cortava conteúdo em telas mais baixas, e uma foto que cobria parte do texto em telas intermediárias), além de pontos médios e baixos de contraste e de área de toque. Os dois altos foram corrigidos e o site foi retestado antes de publicar.
+
+![Versão mobile da tela inicial da Ateliê Cumaru, com a marca e a frase de abertura adaptadas para tela pequena](/assets/cumaru-mobile.png)
+
+## Próximos passos
+
+Como evolução, caberia tratar os pontos médios e baixos já mapeados no QA (contraste de estados inativos, metadados de compartilhamento, metas de estabilidade visual), e substituir os links de blog e redes sociais, hoje decorativos, por conteúdo real, caso o ateliê fictício ganhe uma continuação.`,
       },
     },
     msiidf: {
@@ -1510,6 +1600,88 @@ That way of working, designing straight in code and seeing the result live with 
 ## Next steps
 
 As a next step, it would be worth validating the simulator with real users to calibrate the spending ranges and feedback copy, and testing the page under real paid-traffic conditions, since today it exists as a conceptual design and interaction-direction exercise, not as a market-validated product.`,
+      },
+    },
+    "atelie-cumaru": {
+      name: "Ateliê Cumaru",
+      title: "Portfolio site for an architecture studio",
+      summary: "An institutional site for a fictional residential architecture studio, with a color and typography token system defined before any line of code.",
+      description:
+        "Portfolio site for Cumaru, a fictional residential architecture and interior design studio. The project started with color and typography tokens, went through a design stage on Claude's canvas, and was implemented in Next.js and TypeScript by Claude Code, with an accessibility QA pass before publishing.",
+      tags: ["Design System", "Typography", "Architecture"],
+      imageAlt: "Ateliê Cumaru's opening screen, with the CUMARU wordmark in large type and the site's opening line",
+      caseStudy: {
+        heroSubtitle: "A portfolio site for a fictional residential architecture studio",
+        role: "UI/UX Designer",
+        type: "Personal project · Portfolio site for an architecture studio",
+        skills: ["Design systems and tokens", "Editorial typography", "Directing AI-assisted interaction", "Accessibility QA"],
+        problem:
+          "A small architecture studio's website carries a specific risk: it either ends up looking like a real-estate listing, with a photo grid and a price tag, or it tries too hard to look like a big agency. Neither fits a studio that delivers a handful of houses a year, with time for every detail.\n\nThe personal challenge was solving that with real visual calm: an identity built from a short, named palette and an editorial type scale, instead of generic template components.",
+        solution:
+          "The solution started before any screen: a color and typography token system, with a clear name for every color and every text size, built to repeat without variation across eight case studies and five different pages. That system was refined on Claude's design canvas, where every page (home, projects, project, about, contact) got its own composition and scroll behavior before any production code.\n\nThe final Next.js and TypeScript implementation followed the same token system closely, and went through a round of accessibility and responsiveness QA before going live, fixing the spots where the design alone hadn't accounted for shorter screens or screen readers.",
+        impact: [
+          {
+            value: "12",
+            label: "Named color tokens",
+            description: "A short palette (background, ink, green, gold and their variants) applied across the whole site, with no color floating outside the system.",
+          },
+          {
+            value: "2",
+            label: "High-severity fixes",
+            description: "Accessibility QA flagged 2 high-severity readability issues before launch; both were fixed and retested.",
+          },
+          {
+            value: "5",
+            label: "Published routes",
+            description: "Home, projects, project, about and contact, with the eight case studies stored as data instead of one-off pages.",
+          },
+        ],
+        body: `## Context
+
+Ateliê Cumaru is a personal, conceptual project: a fictional residential architecture and interior design studio, founded in 2014 by two architects, taking on a handful of projects a year with attention to every detail. The site needed to communicate that slower pace through how the content itself shows up on screen.
+
+## The opening screen
+
+The first screen shows the CUMARU wordmark in type large enough to span the full width of the page, followed by a short positioning line and a context block (city, type of practice). The goal was for the first impression to already read as editorial scale, not a real-estate banner.
+
+![Ateliê Cumaru's opening screen, with the CUMARU wordmark in large type and the site's opening line](/assets/cumaru-cover.png)
+
+## From Figma to tokens
+
+Before designing any page, the color and typography system was defined as named tokens, so that every color or text-size decision on the site would draw from a closed set, instead of one-off values repeated screen by screen.
+
+Named colors:
+- \`bg\` and \`bg2\`: two shades of light beige, for the main background and for internal panels (like the menu).
+- \`card\`: a slightly warm white, for project card backgrounds.
+- \`ink\` and \`ink2\`: a near-black with a green cast for primary text, and a green-gray for secondary text.
+- \`mute\` and \`faint\`: two neutral shades for muted text and inactive states.
+- \`green\` and \`green-h\`: the brand green and its darker hover variant.
+- \`gold\` and \`goldt\`: the accent gold, and a darker variant reserved for focus contrast and accessibility.
+- \`line\`: an almost-transparent divider, for separating sections without heavy borders.
+
+Typography follows a six-step scale, largest to smallest: \`giant\` (the CUMARU wordmark and opening headlines), \`h1\`, \`h2\`, \`h3\`, \`lead\` (highlighted paragraphs), and \`body\` (running text), plus \`small\` and \`eyebrow\` for labels. The whole scale uses Instrument Sans as the primary typeface, with Inter Tight as a fallback.
+
+## From Claude Design to Claude Code
+
+With the tokens defined, every page was designed on Claude's design canvas: home, a project list with filters and a gallery/list toggle, a project page with a spec sheet and a before/after comparator, about, and contact. That stage decided each screen's behavior (what animates, what stays pinned while scrolling, what changes on mobile) before any production code.
+
+![Ateliê Cumaru's projects page, with category filters and a toggle between gallery and list view](/assets/cumaru-projetos.png)
+
+The Next.js and TypeScript implementation by Claude Code followed the same tokens closely: one route per page, the eight projects as a single data file instead of loose screens, and the same color and typography names used consistently across every component.
+
+![Ateliê Cumaru's project page, with a title, summary and photo of the interior space](/assets/cumaru-projeto-detalhe.png)
+
+![Ateliê Cumaru's About page, with the studio's positioning copy and a photo of the team](/assets/cumaru-sobre.png)
+
+## QA before launch
+
+Before going live, the site went through a dedicated QA pass: navigation by mouse, wheel, emulated touch and keyboard, across all five routes and all eight projects. The result flagged 2 high-severity readability issues (a pinned header that cut off content on shorter screens, and a photo that covered part of the text at mid-size viewports), plus a set of medium and low-severity contrast and touch-target findings. Both high-severity issues were fixed and the site was retested before publishing.
+
+![Mobile version of Ateliê Cumaru's opening screen, with the wordmark and opening line adapted for a small screen](/assets/cumaru-mobile.png)
+
+## Next steps
+
+As a next step, it would be worth addressing the medium and low-severity findings already mapped in QA (contrast on inactive states, sharing metadata, visual-stability targets), and replacing the blog and social links, decorative for now, with real content, should this fictional studio get a continuation.`,
       },
     },
     msiidf: {
