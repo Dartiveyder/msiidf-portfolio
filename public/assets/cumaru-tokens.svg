@@ -1,0 +1,211 @@
+<svg viewBox="0 0 1700 1180" xmlns="http://www.w3.org/2000/svg" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="1700" height="1180" fill="#1e1e1e"/>
+
+  <!-- top bar -->
+  <rect x="0" y="0" width="1700" height="48" fill="#2a2a2a"/>
+  <rect x="0" y="47" width="1700" height="1" fill="#3a3a3a"/>
+  <text x="24" y="30" fill="#e8e8e8" font-size="15" font-weight="700">Collections</text>
+  <text x="178" y="30" fill="#9a9a9a" font-size="15">⇕</text>
+  <text x="205" y="30" fill="#9a9a9a" font-size="18">+</text>
+  <line x1="256" y1="0" x2="256" y2="1180" stroke="#3a3a3a" stroke-width="1"/>
+  <text x="280" y="30" fill="#e8e8e8" font-size="15" font-weight="700">Name</text>
+  <text x="620" y="30" fill="#e8e8e8" font-size="15" font-weight="700">Light</text>
+  <text x="1660" y="28" fill="#9a9a9a" font-size="20">+</text>
+
+  <!-- left sidebar: collections -->
+  <g font-size="14">
+    <rect x="0" y="48" width="256" height="30" fill="#3a3a3a"/>
+    <text x="24" y="68" fill="#cfcfcf">color.primitives</text>
+    <text x="222" y="68" fill="#9a9a9a">12</text>
+
+    <rect x="0" y="78" width="256" height="30" fill="#45455f"/>
+    <text x="24" y="98" fill="#ffffff" font-weight="700">color.semantic</text>
+    <text x="222" y="98" fill="#cfcfcf">12</text>
+
+    <text x="24" y="128" fill="#9a9a9a">radius</text>
+    <text x="222" y="128" fill="#7a7a7a">2</text>
+
+    <text x="24" y="158" fill="#9a9a9a">size.control</text>
+    <text x="222" y="158" fill="#7a7a7a">2</text>
+
+    <text x="24" y="188" fill="#9a9a9a">space</text>
+    <text x="222" y="188" fill="#7a7a7a">5</text>
+
+    <text x="24" y="218" fill="#9a9a9a">stroke</text>
+    <text x="222" y="218" fill="#7a7a7a">2</text>
+
+    <text x="24" y="248" fill="#9a9a9a">component.button</text>
+    <text x="222" y="248" fill="#7a7a7a">2</text>
+
+    <text x="24" y="278" fill="#9a9a9a">component.field</text>
+    <text x="222" y="278" fill="#7a7a7a">2</text>
+
+    <text x="24" y="308" fill="#9a9a9a">typography.font-family</text>
+    <text x="222" y="308" fill="#7a7a7a">2</text>
+
+    <text x="24" y="338" fill="#9a9a9a">typography.font-size</text>
+    <text x="222" y="338" fill="#7a7a7a">8</text>
+
+    <text x="24" y="368" fill="#9a9a9a">typography.font-weight</text>
+    <text x="222" y="368" fill="#7a7a7a">3</text>
+
+    <text x="24" y="398" fill="#9a9a9a">typography.line-height</text>
+    <text x="222" y="398" fill="#7a7a7a">3</text>
+  </g>
+
+  <line x1="0" y1="420" x2="256" y2="420" stroke="#3a3a3a" stroke-width="1"/>
+
+  <!-- groups panel -->
+  <g font-size="14">
+    <text x="24" y="448" fill="#e8e8e8" font-weight="700">Groups</text>
+    <text x="222" y="448" fill="#9a9a9a">☰</text>
+
+    <rect x="0" y="462" width="256" height="28" fill="#3a3a5c"/>
+    <text x="24" y="481" fill="#ffffff" font-weight="700">All</text>
+    <text x="222" y="481" fill="#cfcfcf">12</text>
+
+    <text x="24" y="511" fill="#cfcfcf">color</text>
+    <text x="222" y="511" fill="#9a9a9a">12</text>
+
+    <text x="42" y="539" fill="#cfcfcf">semantic</text>
+    <text x="222" y="539" fill="#9a9a9a">12</text>
+
+    <text x="60" y="567" fill="#9a9a9a">bg</text>
+    <text x="222" y="567" fill="#7a7a7a">3</text>
+
+    <text x="60" y="595" fill="#9a9a9a">text</text>
+    <text x="222" y="595" fill="#7a7a7a">5</text>
+
+    <text x="60" y="623" fill="#9a9a9a">action</text>
+    <text x="222" y="623" fill="#7a7a7a">2</text>
+
+    <text x="60" y="651" fill="#9a9a9a">stroke</text>
+    <text x="222" y="651" fill="#7a7a7a">2</text>
+  </g>
+
+  <!-- main table -->
+  <g font-size="14">
+    <!-- group: bg -->
+    <text x="280" y="84" fill="#8ab4f8">color / semantic / <tspan font-weight="700" fill="#aecbfa">bg</tspan></text>
+
+    <!-- row: page -->
+    <g>
+      <text x="280" y="118" fill="#9a9a9a">⬡</text>
+      <text x="300" y="118" fill="#e8e8e8">page</text>
+      <rect x="450" y="100" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="106" width="16" height="16" rx="3" fill="#F7F5F0" stroke="#5a5a5a"/>
+      <text x="482" y="118" fill="#d8d8d8" font-size="12.5">color/primitives/beige-100</text>
+    </g>
+
+    <!-- row: surface -->
+    <g>
+      <text x="280" y="154" fill="#9a9a9a">⬡</text>
+      <text x="300" y="154" fill="#e8e8e8">surface</text>
+      <rect x="450" y="136" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="142" width="16" height="16" rx="3" fill="#FBFAF7" stroke="#5a5a5a"/>
+      <text x="482" y="154" fill="#d8d8d8" font-size="12.5">color/primitives/neutral-000</text>
+    </g>
+
+    <!-- row: surface-alt -->
+    <g>
+      <text x="280" y="190" fill="#9a9a9a">⬡</text>
+      <text x="300" y="190" fill="#e8e8e8">surface-alt</text>
+      <rect x="450" y="172" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="178" width="16" height="16" rx="3" fill="#EFEBE3" stroke="#5a5a5a"/>
+      <text x="482" y="190" fill="#d8d8d8" font-size="12.5">color/primitives/beige-200</text>
+    </g>
+
+    <line x1="256" y1="214" x2="1700" y2="214" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- group: text -->
+    <text x="280" y="246" fill="#8ab4f8">color / semantic / <tspan font-weight="700" fill="#aecbfa">text</tspan></text>
+
+    <g>
+      <text x="280" y="280" fill="#9a9a9a">⬡</text>
+      <text x="300" y="280" fill="#e8e8e8">primary</text>
+      <rect x="450" y="262" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="268" width="16" height="16" rx="3" fill="#1A1F1B" stroke="#5a5a5a"/>
+      <text x="482" y="280" fill="#d8d8d8" font-size="12.5">color/primitives/ink-900</text>
+    </g>
+
+    <g>
+      <text x="280" y="316" fill="#9a9a9a">⬡</text>
+      <text x="300" y="316" fill="#e8e8e8">secondary</text>
+      <rect x="450" y="298" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="304" width="16" height="16" rx="3" fill="#51574F" stroke="#5a5a5a"/>
+      <text x="482" y="316" fill="#d8d8d8" font-size="12.5">color/primitives/ink-600</text>
+    </g>
+
+    <g>
+      <text x="280" y="352" fill="#9a9a9a">⬡</text>
+      <text x="300" y="352" fill="#e8e8e8">muted</text>
+      <rect x="450" y="334" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="340" width="16" height="16" rx="3" fill="#868B84" stroke="#5a5a5a"/>
+      <text x="482" y="352" fill="#d8d8d8" font-size="12.5">color/primitives/gray-500</text>
+    </g>
+
+    <g>
+      <text x="280" y="388" fill="#9a9a9a">⬡</text>
+      <text x="300" y="388" fill="#e8e8e8">faint</text>
+      <rect x="450" y="370" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="376" width="16" height="16" rx="3" fill="#C9CBC4" stroke="#5a5a5a"/>
+      <text x="482" y="388" fill="#d8d8d8" font-size="12.5">color/primitives/gray-300</text>
+    </g>
+
+    <g>
+      <text x="280" y="424" fill="#9a9a9a">⬡</text>
+      <text x="300" y="424" fill="#e8e8e8">brand</text>
+      <rect x="450" y="406" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="412" width="16" height="16" rx="3" fill="#B8894A" stroke="#5a5a5a"/>
+      <text x="482" y="424" fill="#d8d8d8" font-size="12.5">color/primitives/gold-600</text>
+    </g>
+
+    <line x1="256" y1="448" x2="1700" y2="448" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- group: action -->
+    <text x="280" y="480" fill="#8ab4f8">color / semantic / <tspan font-weight="700" fill="#aecbfa">action</tspan></text>
+
+    <g>
+      <text x="280" y="514" fill="#9a9a9a">⬡</text>
+      <text x="300" y="514" fill="#e8e8e8">bg</text>
+      <rect x="450" y="496" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="502" width="16" height="16" rx="3" fill="#2F5D45" stroke="#5a5a5a"/>
+      <text x="482" y="514" fill="#d8d8d8" font-size="12.5">color/primitives/green-700</text>
+    </g>
+
+    <g>
+      <text x="280" y="550" fill="#9a9a9a">⬡</text>
+      <text x="300" y="550" fill="#e8e8e8">bg-hover</text>
+      <rect x="450" y="532" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="538" width="16" height="16" rx="3" fill="#1F3F2F" stroke="#5a5a5a"/>
+      <text x="482" y="550" fill="#d8d8d8" font-size="12.5">color/primitives/green-900</text>
+    </g>
+
+    <line x1="256" y1="574" x2="1700" y2="574" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- group: stroke -->
+    <text x="280" y="606" fill="#8ab4f8">color / semantic / <tspan font-weight="700" fill="#aecbfa">stroke</tspan></text>
+
+    <g>
+      <text x="280" y="640" fill="#9a9a9a">⬡</text>
+      <text x="300" y="640" fill="#e8e8e8">default</text>
+      <rect x="450" y="622" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="628" width="16" height="16" rx="3" fill="#1A1F1B" opacity="0.14" stroke="#5a5a5a"/>
+      <text x="482" y="640" fill="#d8d8d8" font-size="12.5">color/primitives/line-rgba</text>
+    </g>
+
+    <g>
+      <text x="280" y="676" fill="#9a9a9a">⬡</text>
+      <text x="300" y="676" fill="#e8e8e8">focus</text>
+      <rect x="450" y="658" width="230" height="28" rx="6" fill="#333333"/>
+      <rect x="458" y="664" width="16" height="16" rx="3" fill="#7E5A25" stroke="#5a5a5a"/>
+      <text x="482" y="676" fill="#d8d8d8" font-size="12.5">color/primitives/gold-800</text>
+    </g>
+
+    <line x1="256" y1="700" x2="1700" y2="700" stroke="#3a3a3a" stroke-width="1"/>
+    <text x="280" y="730" fill="#9a9a9a">+</text>
+    <text x="300" y="730" fill="#9a9a9a">Create variable</text>
+  </g>
+
+  <text x="1660" y="1160" fill="#9a9a9a" font-size="20">?</text>
+</svg>

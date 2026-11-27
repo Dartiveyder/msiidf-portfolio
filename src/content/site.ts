@@ -718,18 +718,31 @@ A primeira tela mostra a marca CUMARU em tipografia grande o bastante para ocupa
 
 ## Do Figma aos tokens
 
-Antes de desenhar qualquer página, o sistema de cor e tipografia foi definido como tokens nomeados, para que toda decisão de cor ou tamanho de texto no site puxasse de um conjunto fechado, em vez de valores soltos repetidos tela por tela.
+Antes de desenhar qualquer página, o sistema de cor e tipografia foi definido como tokens nomeados no Figma, organizados em três camadas que se referenciam em cascata: primitives, semantic e component.
 
-Cores nomeadas:
-- \`bg\` e \`bg2\`: dois tons de bege claro, para o fundo principal e para painéis internos (como o menu).
-- \`card\`: branco levemente quente, para o fundo dos cartões de projeto.
-- \`ink\` e \`ink2\`: um quase-preto esverdeado para texto principal, e um verde-acinzentado para texto secundário.
-- \`mute\` e \`faint\`: dois tons neutros para texto apagado e estados inativos.
-- \`green\` e \`green-h\`: o verde de marca e sua variação mais escura, usada no hover.
-- \`gold\` e \`goldt\`: o dourado de destaque, e uma variação mais escura reservada para contraste de foco e acessibilidade.
-- \`line\`: uma linha divisória quase transparente, para separar seções sem desenhar bordas pesadas.
+A camada \`primitives\` guarda só o valor cru, sem significado de uso: uma rampa de bege, uma rampa de cinza-esverdeado, uma rampa de verde e uma de dourado, cada uma com dois ou três degraus (por exemplo \`beige/100\`, \`beige/200\`, \`green/700\`, \`green/900\`). Ninguém no site aponta direto para um primitive.
 
-Tipografia, numa escala de seis passos, do maior para o menor: \`giant\` (a marca CUMARU e títulos de abertura), \`h1\`, \`h2\`, \`h3\`, \`lead\` (parágrafos de destaque) e \`body\` (texto corrido), além de \`small\` e \`eyebrow\` para rótulos. Toda a escala usa a fonte Instrument Sans como primária, com Inter Tight como alternativa.
+A camada \`semantic\` é a que o site realmente consome: cada variável tem um nome de papel, não de cor, e aponta para um primitive específico. É aqui que moram os tokens nomeados usados em todo o CSS:
+- \`bg/page\` e \`bg/surface-alt\`: dois tons de bege claro, para o fundo principal e para painéis internos (como o menu).
+- \`bg/surface\`: branco levemente quente, para o fundo dos cartões de projeto.
+- \`text/primary\` e \`text/secondary\`: um quase-preto esverdeado para texto principal, e um verde-acinzentado para texto secundário.
+- \`text/muted\` e \`text/faint\`: dois tons neutros para texto apagado e estados inativos.
+- \`text/brand\`: o dourado de destaque, usado em rótulos e acentos.
+- \`action/bg\` e \`action/bg-hover\`: o verde de marca e sua variação mais escura, usada no hover de botões.
+- \`stroke/default\` e \`stroke/focus\`: uma linha divisória quase transparente para separar seções sem bordas pesadas, e um dourado mais escuro reservado para contraste de foco e acessibilidade.
+
+A camada \`component\` é a mais fina: só existe onde um componente específico precisava de um nome próprio em vez de reusar o semantic direto, como \`component.button/bg\` (que aponta para \`action/bg\`) ou \`component.field/border-focus\` (que aponta para \`stroke/focus\`). A maioria dos elementos do site, porém, consome o semantic diretamente, sem precisar de um alias de componente.
+
+![Painel de variáveis do Figma com as coleções color.primitives, color.semantic, radius, size.control, space, stroke e typography do projeto Ateliê Cumaru](/assets/cumaru-tokens.svg)
+
+Fora a cor, o arquivo tinha mais seis coleções menores, todas pensadas para caber num site pequeno sem virar um sistema inchado:
+- \`radius\`: só dois valores, \`none\` (cantos retos em praticamente toda a interface, de propósito) e \`full\` (círculo perfeito, usado só no seletor de antes-e-depois e nos retratos da equipe).
+- \`size.control\`: \`sm\` (44px) e \`md\` (48px), a altura mínima de botões, campos e links, alinhada ao alvo de toque mínimo de acessibilidade.
+- \`space\`: uma escala curta de cinco passos (8, 12, 20, 40 e 64px), cobrindo do espaçamento entre ícone e texto até o respiro entre blocos grandes da página.
+- \`stroke\`: \`hairline\` (1px, as linhas divisórias) e \`focus\` (2px, o contorno de foco pelo teclado).
+- \`typography.font-family\`, \`typography.font-size\`, \`typography.font-weight\` e \`typography.line-height\`: a escala de tipografia em quatro coleções separadas, para poder trocar peso ou entrelinha sem recriar a escala de tamanho inteira.
+
+A escala de tamanho de texto tem oito passos, do maior para o menor: \`giant\` (a marca CUMARU e títulos de abertura), \`h1\`, \`h2\`, \`h3\`, \`lead\` (parágrafos de destaque), \`body\` (texto corrido), \`small\` e \`eyebrow\` (rótulos). Toda a escala usa a fonte Instrument Sans como primária, com Inter Tight como alternativa, em três pesos (regular, médio e negrito) e três alturas de linha (apertada para títulos, confortável para texto corrido).
 
 ## Do Claude Design ao Claude Code
 
@@ -1648,18 +1661,31 @@ The first screen shows the CUMARU wordmark in type large enough to span the full
 
 ## From Figma to tokens
 
-Before designing any page, the color and typography system was defined as named tokens, so that every color or text-size decision on the site would draw from a closed set, instead of one-off values repeated screen by screen.
+Before designing any page, the color and typography system was defined as named tokens in Figma, organized into three layers that reference each other in cascade: primitives, semantic, and component.
 
-Named colors:
-- \`bg\` and \`bg2\`: two shades of light beige, for the main background and for internal panels (like the menu).
-- \`card\`: a slightly warm white, for project card backgrounds.
-- \`ink\` and \`ink2\`: a near-black with a green cast for primary text, and a green-gray for secondary text.
-- \`mute\` and \`faint\`: two neutral shades for muted text and inactive states.
-- \`green\` and \`green-h\`: the brand green and its darker hover variant.
-- \`gold\` and \`goldt\`: the accent gold, and a darker variant reserved for focus contrast and accessibility.
-- \`line\`: an almost-transparent divider, for separating sections without heavy borders.
+The \`primitives\` layer holds only the raw value, with no meaning attached: a beige ramp, a green-gray ramp, a green ramp, and a gold ramp, each with two or three steps (for example \`beige/100\`, \`beige/200\`, \`green/700\`, \`green/900\`). Nothing on the site points directly at a primitive.
 
-Typography follows a six-step scale, largest to smallest: \`giant\` (the CUMARU wordmark and opening headlines), \`h1\`, \`h2\`, \`h3\`, \`lead\` (highlighted paragraphs), and \`body\` (running text), plus \`small\` and \`eyebrow\` for labels. The whole scale uses Instrument Sans as the primary typeface, with Inter Tight as a fallback.
+The \`semantic\` layer is what the site actually consumes: every variable has a role name, not a color name, and points to a specific primitive. This is where the named tokens used across the whole CSS live:
+- \`bg/page\` and \`bg/surface-alt\`: two shades of light beige, for the main background and for internal panels (like the menu).
+- \`bg/surface\`: a slightly warm white, for project card backgrounds.
+- \`text/primary\` and \`text/secondary\`: a near-black with a green cast for primary text, and a green-gray for secondary text.
+- \`text/muted\` and \`text/faint\`: two neutral shades for muted text and inactive states.
+- \`text/brand\`: the accent gold, used for labels and accents.
+- \`action/bg\` and \`action/bg-hover\`: the brand green and its darker hover variant.
+- \`stroke/default\` and \`stroke/focus\`: an almost-transparent divider for separating sections without heavy borders, and a darker gold reserved for focus contrast and accessibility.
+
+The \`component\` layer is the thinnest one: it only exists where a specific component needed its own name instead of reusing the semantic token directly, like \`component.button/bg\` (which points to \`action/bg\`) or \`component.field/border-focus\` (which points to \`stroke/focus\`). Most elements on the site, though, consume the semantic layer directly, with no component alias needed.
+
+![Figma variables panel with the color.primitives, color.semantic, radius, size.control, space, stroke, and typography collections for the Ateliê Cumaru project](/assets/cumaru-tokens.svg)
+
+Beyond color, the file had six smaller collections, all sized to fit a small site without turning into a bloated system:
+- \`radius\`: only two values, \`none\` (square corners across almost the entire interface, by design) and \`full\` (a perfect circle, used only on the before/after slider handle and the team portraits).
+- \`size.control\`: \`sm\` (44px) and \`md\` (48px), the minimum height for buttons, fields and links, aligned to the minimum accessible touch target.
+- \`space\`: a short five-step scale (8, 12, 20, 40 and 64px), covering everything from the gap between an icon and its label to the breathing room between large page blocks.
+- \`stroke\`: \`hairline\` (1px, the divider lines) and \`focus\` (2px, the keyboard focus outline).
+- \`typography.font-family\`, \`typography.font-size\`, \`typography.font-weight\`, and \`typography.line-height\`: the type scale split into four separate collections, so weight or line-height can change without rebuilding the whole size scale.
+
+The text-size scale has eight steps, largest to smallest: \`giant\` (the CUMARU wordmark and opening headlines), \`h1\`, \`h2\`, \`h3\`, \`lead\` (highlighted paragraphs), \`body\` (running text), \`small\`, and \`eyebrow\` (labels). The whole scale uses Instrument Sans as the primary typeface, with Inter Tight as a fallback, across three weights (regular, medium, bold) and three line-heights (tight for headings, comfortable for running text).
 
 ## From Claude Design to Claude Code
 
