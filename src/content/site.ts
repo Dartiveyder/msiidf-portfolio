@@ -594,22 +594,22 @@ E o site inteiro, agendamento, painel administrativo e autenticação inclusos, 
       description:
         "Landing page conceitual para uma empresa fictícia de energia solar, construída inteiramente em HTML, CSS e JavaScript com o Claude Code. Simulador de economia em 4 passos, mapa interativo de obras instaladas e uma narrativa guiada por scroll, do primeiro rascunho ao site publicado em uma única sessão de trabalho.",
       tags: ["Landing Page", "Energia Solar", "Interatividade"],
-      imageAlt: "Herói do site da EcoSun com painel solar 3D e contador de geração ao vivo",
+      imageAlt: "Tela inicial do site da EcoSun com painel solar 3D e contador de geração ao vivo",
       caseStudy: {
         heroSubtitle: "Landing page interativa para uma empresa fictícia de energia solar",
         role: "UI/UX Designer",
         type: "Projeto autoral · Landing page de energia solar",
-        skills: ["UI Design", "Storytelling por scroll", "Prototipação de alta fidelidade", "Direção de interação com IA"],
+        skills: ["UI Design", "Clareza de proposta de valor", "Prototipação de alta fidelidade", "Direção de interação com IA"],
         problem:
           "A maioria dos sites de empresas de energia solar é a mesma vitrine genérica: um texto institucional, algumas fotos de placas e um formulário de orçamento. Quem visita a página não sabe se vale a pena para a própria casa antes de falar com alguém, e raramente vê prova concreta de que a empresa já instalou sistemas de verdade.\n\nO desafio autoral era resolver isso com uma página só, sem backend: dar ao visitante uma forma de simular a própria economia antes de qualquer contato, e mostrar obras reais com números reais, mantendo tudo leve e rápido de publicar.",
         solution:
-          "A solução foi estruturar a página inteira em torno da metáfora do próprio produto: captação, conversão, distribuição e economia. O herói usa o scroll para \"energizar\" um painel solar animado, com um contador de geração ao vivo que reage à rolagem, estabelecendo o tom antes de qualquer texto explicativo.\n\nNo centro da página fica um simulador de 4 passos (região, tipo de imóvel, faixa de gasto, tipo de telhado) com uma maquete isométrica que ganha placas solares em tempo real conforme o visitante responde — o simulador funciona como um vendedor silencioso, qualificando o interesse antes de qualquer contato humano. Abaixo, um mapa interativo do Brasil com seis obras reais (residência, clínica, indústria, propriedade rural) mostra potência instalada e economia mensal de cada caso, reforçando prova social com dado concreto em vez de depoimento genérico.",
+          "A solução foi pensar a tela inicial como resposta rápida a três perguntas: do que se trata o site, o que dá para fazer ali mesmo, e como falar com alguém se for o caso. Um painel solar 3D reage à rolagem da página, com um contador de geração ao vivo subindo em kW, e os dois caminhos mais importantes, simular a própria economia e falar no WhatsApp, ficam visíveis desde o primeiro instante, sem precisar procurar.\n\nNo centro da página fica um simulador de economia em 4 passos (região, tipo de imóvel, faixa de gasto mensal e tipo de telhado), construído para responder uma pergunta de cada vez. A cada resposta, uma maquete isométrica da instalação se atualiza ao vivo, funcionando como um vendedor silencioso que qualifica o interesse antes de qualquer contato humano. Logo abaixo, um mapa interativo do Brasil com seis obras reais (residência, clínica, indústria, propriedade rural) mostra potência instalada e economia mensal de cada caso, reforçando prova social com dado concreto em vez de depoimento genérico.",
         impact: [
           {
-            value: "1",
-            label: "Sessão contínua",
+            value: "4",
+            label: "Passos no simulador",
             description:
-              "Herói animado, simulador, mapa interativo, depoimentos e FAQ foram desenhados e implementados numa única sessão de trabalho com o Claude Code, sem handoff entre design e código.",
+              "Região, tipo de imóvel, gasto mensal e tipo de telhado. O visitante estima o próprio sistema antes de falar com qualquer vendedor.",
           },
           {
             value: "2",
@@ -618,26 +618,26 @@ E o site inteiro, agendamento, painel administrativo e autenticação inclusos, 
           },
           {
             value: "6",
-            label: "Seções interativas",
+            label: "Obras reais no mapa",
             description:
-              "Herói com scroll-energia, simulador de 4 passos, linha do tempo, mapa de obras, depoimentos e FAQ, todas na mesma página, sem nenhuma biblioteca de UI externa.",
+              "De residência a indústria, cada uma com foto, potência instalada em kWp e economia mensal real, em vez de depoimento genérico.",
           },
         ],
         body: `## Contexto
 
-EcoSun é um projeto autoral e conceitual: uma empresa fictícia de energia solar, criada para explorar até onde dá para levar uma landing page só com HTML, CSS e JavaScript, sem framework, sem build, sem backend — e ainda assim entregar uma experiência que pareça um produto, não um folheto.
+EcoSun é um projeto autoral e conceitual: uma empresa fictícia de energia solar, criada para explorar até onde dá para levar uma landing page só com HTML, CSS e JavaScript, sem framework, sem build e sem backend, e ainda assim entregar uma experiência que pareça um produto, não um folheto.
 
 A referência de tom era o oposto do site institucional genérico do setor: em vez de só explicar o que é energia solar, a página deveria deixar o visitante experimentar a ideia antes de qualquer contato com um vendedor.
 
 ## O scroll como narrativa
 
-O herói usa a rolagem da página como mecanismo de interação: um painel solar 3D vai "energizando" conforme o visitante rola a tela, com um contador de geração ao vivo em kW subindo em tempo real, e rótulos de captação, conversão, distribuição e economia aparecendo ao redor do painel na ordem certa. A ideia é que a metáfora do produto apareça no corpo antes mesmo de qualquer frase explicar o que a empresa faz.
+O objetivo da tela inicial era de UX antes de ser visual: em poucos segundos, sem precisar ler o texto todo, o visitante devia entender que está num site de energia solar, que existe uma forma de simular a própria economia, e que dá para falar direto com alguém pelo WhatsApp. Um painel solar 3D reage à rolagem da página, com um contador de geração ao vivo subindo em kW, e os dois botões principais, simular economia e falar no WhatsApp, ficam sempre visíveis, sem disputar atenção com o resto do conteúdo.
 
-![Herói da EcoSun com painel solar 3D, contador de geração ao vivo e rótulos de captação, conversão, distribuição e economia](/assets/ecosun-cover.png)
+![Tela inicial da EcoSun com painel solar 3D, contador de geração ao vivo e rótulos de captação, conversão, distribuição e economia](/assets/ecosun-cover.png)
 
 ## O simulador como vendedor silencioso
 
-O centro da página é um simulador de economia em 4 passos — região, tipo de imóvel, faixa de gasto mensal e tipo de telhado — construído para responder uma pergunta de cada vez, sem formulário longo. A cada resposta, uma maquete isométrica da instalação se atualiza ao vivo: o telhado ganha placas solares, o contador de placas e de kWp sobe, e o nível de sol muda conforme a região escolhida.
+O centro da página é um simulador de economia em 4 passos (região, tipo de imóvel, faixa de gasto mensal e tipo de telhado), construído para responder uma pergunta de cada vez, sem formulário longo. A cada resposta, uma maquete isométrica da instalação se atualiza ao vivo: o telhado ganha placas solares, o contador de placas e de kWp sobe, e o nível de sol muda conforme a região escolhida.
 
 ![Simulador da EcoSun completo, com a maquete isométrica mostrando 9 placas instaladas no telhado e o resumo do sistema](/assets/ecosun-simulador.png)
 
@@ -649,15 +649,15 @@ Abaixo do simulador, um mapa interativo do Brasil mostra seis obras instaladas, 
 
 ![Mapa interativo do Brasil com um ponto selecionado em Campinas/SP e a galeria de obras com foto, potência e economia mensal](/assets/ecosun-mapa.png)
 
-A página fecha com depoimentos que também trazem o valor de economia em destaque, uma seção de dúvidas frequentes em formato de acordeão, e um CTA direto para WhatsApp — sempre reforçando o mesmo padrão de prova concreta em vez de afirmação genérica.
+A página fecha com depoimentos que também trazem o valor de economia em destaque, uma seção de dúvidas frequentes em formato de acordeão, e um CTA direto para WhatsApp, sempre reforçando o mesmo padrão de prova concreta em vez de afirmação genérica.
 
 ## Como o projeto foi construído
 
-Diferente dos outros projetos autorais deste portfólio, a EcoSun não passou por Figma antes do código: todo o design, incluindo a lógica do simulador e a animação do herói, foi resolvido diretamente em HTML, CSS e JavaScript, numa única sessão de trabalho contínua com o Claude Code, ao longo de dois dias — da primeira tela em branco ao site publicado em produção na Vercel.
+Diferente dos outros projetos autorais deste portfólio, a EcoSun não passou por Figma antes do código: todo o design, incluindo a lógica do simulador e a animação da tela inicial, foi resolvido diretamente em HTML, CSS e JavaScript, numa única sessão de trabalho contínua com o Claude Code, ao longo de dois dias, da primeira tela em branco ao site publicado em produção na Vercel.
 
-Essa forma de trabalhar, desenhando direto em código e vendo o resultado ao vivo a cada ajuste, é o que permitiu empacotar seis seções interativas diferentes (herói, simulador, linha do tempo, mapa, depoimentos e FAQ) num único arquivo, sem framework e sem nenhuma dependência de UI além de uma fonte do Google Fonts.
+Essa forma de trabalhar, desenhando direto em código e vendo o resultado ao vivo a cada ajuste, é o que permitiu empacotar seis seções diferentes (tela inicial, simulador, linha do tempo, mapa, depoimentos e FAQ) num único arquivo, sem framework e sem nenhuma dependência de UI além de uma fonte do Google Fonts.
 
-![Versão mobile do herói da EcoSun, com o painel solar e o CTA principal adaptados para tela pequena](/assets/ecosun-mobile.png)
+![Versão mobile da tela inicial da EcoSun, com o painel solar e o CTA principal adaptados para tela pequena](/assets/ecosun-mobile.png)
 
 ## Próximos passos
 
@@ -1443,22 +1443,22 @@ And the whole site, booking, admin panel and authentication included, now runs o
       description:
         "Conceptual landing page for a fictional solar energy company, built entirely in HTML, CSS and JavaScript with Claude Code. A 4-step savings simulator, an interactive map of installed projects, and a scroll-driven narrative, from the first blank screen to a published site in a single work session.",
       tags: ["Landing Page", "Solar Energy", "Interactivity"],
-      imageAlt: "EcoSun's hero with a 3D solar panel and a live generation counter",
+      imageAlt: "EcoSun's opening screen with a 3D solar panel and a live generation counter",
       caseStudy: {
         heroSubtitle: "An interactive landing page for a fictional solar energy company",
         role: "UI/UX Designer",
         type: "Personal project · Solar energy landing page",
-        skills: ["UI Design", "Scroll storytelling", "High-fidelity prototyping", "Directing AI-assisted interaction"],
+        skills: ["UI Design", "Value proposition clarity", "High-fidelity prototyping", "Directing AI-assisted interaction"],
         problem:
           "Most solar energy companies' websites are the same generic brochure: an institutional blurb, a few photos of panels, and a quote request form. Visitors have no way to tell whether it's worth it for their own house before talking to a salesperson, and they rarely see concrete proof that the company has actually installed real systems.\n\nThe personal challenge was solving that with a single page, no backend: give the visitor a way to simulate their own savings before any contact, and show real installs with real numbers, while keeping everything light and fast to ship.",
         solution:
-          "The solution was structuring the whole page around the product's own metaphor: capture, conversion, distribution, and savings. The hero uses scroll to \"energize\" an animated solar panel, with a live generation counter that reacts to scrolling, setting the tone before any explanatory copy.\n\nAt the center of the page sits a 4-step simulator (region, property type, spending range, roof type) with an isometric model that gains solar panels live as the visitor answers — the simulator works as a silent salesperson, qualifying interest before any human contact. Below it, an interactive map of Brazil with six real installs (home, clinic, factory, rural property) shows installed capacity and monthly savings for each case, backing up social proof with a concrete number instead of a generic quote.",
+          "The solution was treating the opening screen as a quick answer to three questions: what is this site about, what can I do here right now, and how do I talk to someone if I want to. A 3D solar panel reacts to page scroll, with a live generation counter climbing in kW, and the two most important paths, simulating your own savings and talking on WhatsApp, are visible from the first moment, with nothing to search for.\n\nAt the center of the page sits a 4-step savings simulator (region, property type, monthly spending range, and roof type), built to ask one question at a time. With every answer, an isometric model of the installation updates live, working as a silent salesperson that qualifies interest before any human contact. Right below it, an interactive map of Brazil with six real installs (home, clinic, factory, rural property) shows installed capacity and monthly savings for each case, backing up social proof with a concrete number instead of a generic quote.",
         impact: [
           {
-            value: "1",
-            label: "Continuous session",
+            value: "4",
+            label: "Steps in the simulator",
             description:
-              "The animated hero, simulator, interactive map, testimonials and FAQ were all designed and built in a single work session with Claude Code, with no handoff between design and code.",
+              "Region, property type, monthly spending, and roof type. The visitor estimates their own system before talking to any salesperson.",
           },
           {
             value: "2",
@@ -1467,26 +1467,25 @@ And the whole site, booking, admin panel and authentication included, now runs o
           },
           {
             value: "6",
-            label: "Interactive sections",
-            description:
-              "A scroll-energized hero, a 4-step simulator, a timeline, a project map, testimonials and an FAQ, all on one page, with no external UI library.",
+            label: "Real installs on the map",
+            description: "From a home to a factory, each with a photo, installed capacity in kWp and real monthly savings, instead of a generic quote.",
           },
         ],
         body: `## Context
 
-EcoSun is a personal, conceptual project: a fictional solar energy company, built to explore how far a landing page can go with nothing but HTML, CSS and JavaScript — no framework, no build step, no backend — and still feel like a product rather than a brochure.
+EcoSun is a personal, conceptual project: a fictional solar energy company, built to explore how far a landing page can go with nothing but HTML, CSS and JavaScript, no framework, no build step, no backend, and still feel like a product rather than a brochure.
 
 The tone reference was the opposite of the industry's generic institutional website: instead of just explaining what solar energy is, the page should let the visitor experience the idea before any contact with a salesperson.
 
 ## Scroll as narrative
 
-The hero uses page scroll as its interaction mechanism: a 3D solar panel "energizes" as the visitor scrolls, with a live generation counter in kW climbing in real time, and capture, conversion, distribution, and savings labels appearing around the panel in the right order. The idea is for the product's own metaphor to show up in the body before any sentence explains what the company does.
+The opening screen's goal was UX before it was visual: in a few seconds, without needing to read much, the visitor should understand that this is a solar energy site, that there's a way to simulate their own savings, and that they can talk to someone directly on WhatsApp. A 3D solar panel reacts to page scroll, with a live generation counter climbing in kW, and the two main buttons, simulate savings and talk on WhatsApp, stay visible at all times, without competing for attention with the rest of the content.
 
-![EcoSun's hero with a 3D solar panel, a live generation counter, and capture/conversion/distribution/savings labels](/assets/ecosun-cover.png)
+![EcoSun's opening screen with a 3D solar panel, a live generation counter, and capture/conversion/distribution/savings labels](/assets/ecosun-cover.png)
 
 ## The simulator as a silent salesperson
 
-The center of the page is a 4-step savings simulator — region, property type, monthly spending range, and roof type — built to ask one question at a time instead of a long form. With every answer, an isometric model of the installation updates live: the roof gains solar panels, the panel and kWp counters climb, and the sun's intensity changes based on the chosen region.
+The center of the page is a 4-step savings simulator (region, property type, monthly spending range, and roof type), built to ask one question at a time instead of a long form. With every answer, an isometric model of the installation updates live: the roof gains solar panels, the panel and kWp counters climb, and the sun's intensity changes based on the chosen region.
 
 ![EcoSun's finished simulator, with the isometric model showing 9 panels installed on the roof and the system summary](/assets/ecosun-simulador.png)
 
@@ -1498,15 +1497,15 @@ Below the simulator, an interactive map of Brazil shows six installed projects, 
 
 ![Interactive map of Brazil with a selected point in Campinas, SP and the project gallery showing photo, capacity and monthly savings](/assets/ecosun-mapa.png)
 
-The page closes with testimonials that also highlight the savings figure, an accordion-style FAQ section, and a direct WhatsApp CTA — always reinforcing the same pattern of concrete proof over a generic claim.
+The page closes with testimonials that also highlight the savings figure, an accordion-style FAQ section, and a direct WhatsApp CTA, always reinforcing the same pattern of concrete proof over a generic claim.
 
 ## How the project was actually built
 
-Unlike the other personal projects in this portfolio, EcoSun never went through Figma before code: all of the design, including the simulator's logic and the hero's animation, was worked out directly in HTML, CSS and JavaScript, in a single continuous work session with Claude Code, over two days — from the first blank screen to a site live in production on Vercel.
+Unlike the other personal projects in this portfolio, EcoSun never went through Figma before code: all of the design, including the simulator's logic and the opening screen's animation, was worked out directly in HTML, CSS and JavaScript, in a single continuous work session with Claude Code, over two days, from the first blank screen to a site live in production on Vercel.
 
-That way of working, designing straight in code and seeing the result live with every change, is what made it possible to pack six different interactive sections (hero, simulator, timeline, map, testimonials and FAQ) into a single file, with no framework and no UI dependency beyond a Google Fonts import.
+That way of working, designing straight in code and seeing the result live with every change, is what made it possible to pack six different sections (opening screen, simulator, timeline, map, testimonials and FAQ) into a single file, with no framework and no UI dependency beyond a Google Fonts import.
 
-![Mobile version of EcoSun's hero, with the solar panel and main CTA adapted for a small screen](/assets/ecosun-mobile.png)
+![Mobile version of EcoSun's opening screen, with the solar panel and main CTA adapted for a small screen](/assets/ecosun-mobile.png)
 
 ## Next steps
 
