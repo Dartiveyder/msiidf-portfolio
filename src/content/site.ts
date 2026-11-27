@@ -28,6 +28,8 @@ export type CaseStudy = {
 
 export type Project = {
   slug: string;
+  /** "produtos" = UX/product design case studies, "sites" = built websites and landing pages. */
+  category: "produtos" | "sites";
   icon: string;
   image?: string;
   /** Overrides the default alt text (project name) for the cover image. */
@@ -61,12 +63,14 @@ type ProjectText = Pick<Project, "name" | "title" | "summary" | "description" | 
 const projectsMeta: ProjectMeta[] = [
   {
     slug: "pesquisa-ux-publicidade-emocional",
+    category: "produtos",
     icon: "🎓",
     image: "/assets/pesquisa-cover.png",
     tools: ["Google Forms"],
   },
   {
     slug: "flow",
+    category: "produtos",
     icon: "/assets/flow-icon.png",
     image: "/assets/flow-screenshot.png",
     tools: ["Figma", "Clarity", "Teams", "ChatGPT"],
@@ -77,6 +81,7 @@ const projectsMeta: ProjectMeta[] = [
   },
   {
     slug: "jobfy",
+    category: "produtos",
     icon: "/assets/jobfy-icon.png",
     image: "/assets/jobfy-screenshot.png",
     tools: ["Figma", "Clarity", "Teams", "ChatGPT"],
@@ -87,6 +92,7 @@ const projectsMeta: ProjectMeta[] = [
   },
   {
     slug: "delivery-de-roupas",
+    category: "produtos",
     icon: "/assets/malla-icon.png",
     image: "/assets/delivery-roupas-screenshot.png",
     tools: ["Figma", "Maze"],
@@ -94,18 +100,21 @@ const projectsMeta: ProjectMeta[] = [
   },
   {
     slug: "nfg",
+    category: "produtos",
     icon: "/assets/nfg-icon.png",
     image: "/assets/nfg-hero.png",
     externalUrl: "https://www.behance.net/gallery/198699925/Redesign-NFG-Nota-Fiscal-Gaucha",
   },
   {
     slug: "nicolash",
+    category: "sites",
     icon: "💅",
     image: "/assets/nicolash-cover.png",
     tools: ["Claude Code", "Vercel", "HostGator", "cPanel"],
   },
   {
     slug: "msiidf",
+    category: "produtos",
     icon: "/assets/msiidf-icon.png",
     image: "/assets/msiidf-cover.png",
     tools: ["Figma"],
@@ -113,6 +122,7 @@ const projectsMeta: ProjectMeta[] = [
   },
   {
     slug: "fighterx",
+    category: "sites",
     icon: "/assets/fighterx-icon.png",
     image: "/assets/fighterx-screenshot.png",
     tools: ["Figma", "Framer"],
@@ -120,6 +130,7 @@ const projectsMeta: ProjectMeta[] = [
   },
   {
     slug: "universal-streaming",
+    category: "sites",
     icon: "/assets/universal-streaming-icon.png",
     image: "/assets/universal-screenshot.png",
     tools: ["Figma", "Framer"],
@@ -1748,7 +1759,7 @@ export type SiteText = {
     ctaHeading: string;
     ctaButton: string;
   };
-  projetos: { heading: Heading };
+  projetos: { heading: Heading; tabs: { produtos: string; sites: string } };
   projetoDetalhe: {
     back: string;
     toolsHeading: string;
@@ -1957,6 +1968,7 @@ const pt: SiteText = {
   },
   projetos: {
     heading: { title: "Projetos e", highlight: "Trabalhos" },
+    tabs: { produtos: "Produtos & Sistemas", sites: "Sites & Landing Pages" },
   },
   projetoDetalhe: {
     back: "← VOLTAR PARA PROJETOS",
@@ -2175,6 +2187,7 @@ const en: SiteText = {
   },
   projetos: {
     heading: { title: "Projects and", highlight: "Work" },
+    tabs: { produtos: "Products & Systems", sites: "Sites & Landing Pages" },
   },
   projetoDetalhe: {
     back: "← BACK TO PROJECTS",
