@@ -7,6 +7,7 @@ export type HeroCta = {
 
 export type HeroProps = {
   videoSrc?: string;
+  videoPoster?: string;
   skills?: string[];
   subtitle: string;
   primaryCta: HeroCta;
@@ -17,6 +18,7 @@ export type HeroProps = {
 
 export function Hero({
   videoSrc,
+  videoPoster,
   skills = ["Product Design", "UX Design", "UI Design", "UX Research"],
   subtitle,
   primaryCta,
@@ -36,10 +38,14 @@ export function Hero({
         {videoSrc ? (
           <video
             src={videoSrc}
+            poster={videoPoster}
             autoPlay
             loop
             muted
             playsInline
+            preload="auto"
+            width={1920}
+            height={1080}
             className="mx-auto -mt-4 block h-auto w-full max-w-[900px] rounded-2xl"
           />
         ) : null}

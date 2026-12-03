@@ -21,6 +21,7 @@ export default function Home() {
     <>
       <Hero
         videoSrc="/assets/hero-video.mp4"
+        videoPoster="/assets/hero-poster.jpg"
         skills={text.home.heroSkills}
         subtitle={text.brand.role}
         primaryCta={{ label: text.home.heroCtaPrimary, href: "/projetos" }}
