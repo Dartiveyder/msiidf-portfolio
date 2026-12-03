@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 
 export type HeroCta = {
@@ -25,6 +29,19 @@ export function Hero({
   secondaryCta,
   tickerText = "FIGMA · FRAMER · FIGMA · FRAMER · FIGMA · FRAMER · FIGMA · FRAMER",
 }: HeroProps) {
+  const [playVideo, setPlayVideo] = useState(false);
+
+  useEffect(() => {
+    if (!videoSrc) return;
+    if (document.readyState === "complete") {
+      const id = requestAnimationFrame(() => setPlayVideo(true));
+      return () => cancelAnimationFrame(id);
+    }
+    const onLoad = () => setPlayVideo(true);
+    window.addEventListener("load", onLoad, { once: true });
+    return () => window.removeEventListener("load", onLoad);
+  }, [videoSrc]);
+
   return (
     <section className="relative overflow-hidden border-b border-border-hairline bg-bg-pure px-5 pt-[90px] pb-[50px] text-center content:px-12 content:pt-[120px] content:pb-[90px]">
       <div
@@ -35,7 +52,7 @@ export function Hero({
       </div>
 
       <div className="relative">
-        {videoSrc ? (
+        {videoSrc && playVideo ? (
           <video
             src={videoSrc}
             poster={videoPoster}
@@ -46,6 +63,15 @@ export function Hero({
             preload="auto"
             width={1920}
             height={1080}
+            className="mx-auto -mt-4 block h-auto w-full max-w-[900px] rounded-2xl"
+          />
+        ) : videoSrc && videoPoster ? (
+          <Image
+            src={videoPoster}
+            alt=""
+            width={1920}
+            height={1080}
+            priority
             className="mx-auto -mt-4 block h-auto w-full max-w-[900px] rounded-2xl"
           />
         ) : null}
