@@ -458,17 +458,17 @@ O redesign resultou em telas mais legíveis, com áreas de toque adequadas e um 
     },
     nicolash: {
       name: "Nicolash",
-      title: "Site com agendamento online",
+      title: "Agendamento online com painel administrativo",
       summary:
-        "Site institucional que evoluiu para um sistema completo de agendamento online, com painel administrativo e dados criptografados, do design à publicação com Claude Code.",
+        "Sistema completo de agendamento online, com painel administrativo e dados criptografados, do design à publicação com Claude Code.",
       description:
-        "Construção de ponta a ponta com Claude Code: de um handoff de design a um site com agendamento online, painel administrativo mobile-first e criptografia de dados, migrado de Next.js/Vercel para PHP/MySQL na HostGator para reduzir o custo de hospedagem.",
+        "Construção de ponta a ponta com Claude Code: de um handoff de design a um sistema de agendamento online, painel administrativo mobile-first e criptografia de dados, migrado de Next.js/Vercel para PHP/MySQL na HostGator para reduzir o custo de hospedagem.",
       tags: ["Desenvolvimento full-stack", "Claude Code", "Produto"],
       imageAlt:
         "Mockup de um aplicativo de agendamento online para um estúdio de beleza, com calendário, horários disponíveis e painel administrativo.",
       caseStudy: {
         heroSubtitle:
-          "Como um estúdio de beleza foi do zero a um site com agendamento online e painel administrativo, construído do início à publicação com Claude Code",
+          "Como um estúdio de beleza foi do zero a um sistema de agendamento online com painel administrativo, construído do início à publicação com Claude Code",
         note: "Este case documenta, de forma didática, uma jornada real de desenvolvimento com Claude Code, do design à publicação. Nome do negócio, cidade e valores foram alterados para preservar a privacidade da cliente.",
         role: "Desenvolvedor full-stack",
         type: "Desenvolvimento web · Produto",
@@ -682,16 +682,16 @@ Como evolução, caberia validar o simulador com usuários reais para calibrar a
     },
     "atelie-cumaru": {
       name: "Ateliê Cumaru",
-      title: "Site de portfólio para ateliê de arquitetura",
-      summary: "Site institucional para um ateliê fictício de arquitetura residencial, com sistema de tokens de cor e tipografia definido antes de qualquer linha de código.",
+      title: "Ateliê de arquitetura residencial",
+      summary: "Ateliê fictício de arquitetura residencial e design de interiores, com sistema de tokens de cor e tipografia definido antes de qualquer linha de código.",
       description:
-        "Site de portfólio para a Cumaru, ateliê fictício de arquitetura residencial e design de interiores. O projeto começou pelos tokens de cor e tipografia, passou por uma etapa de design no canvas do Claude e foi implementado em Next.js e TypeScript pelo Claude Code, com QA de acessibilidade antes de publicar.",
+        "Cumaru é um ateliê fictício de arquitetura residencial e design de interiores. O projeto começou pelos tokens de cor e tipografia, passou por uma etapa de design no canvas do Claude e foi implementado em Next.js e TypeScript pelo Claude Code, com QA de acessibilidade antes de publicar.",
       tags: ["Design System", "Tipografia", "Arquitetura"],
       imageAlt: "Tela inicial do site da Ateliê Cumaru, com a marca CUMARU em tipografia grande e a frase de abertura do site",
       caseStudy: {
-        heroSubtitle: "Site de portfólio para um ateliê fictício de arquitetura residencial",
+        heroSubtitle: "Ateliê fictício de arquitetura residencial e design de interiores",
         role: "UI/UX Designer",
-        type: "Projeto autoral · Site de portfólio para ateliê de arquitetura",
+        type: "Projeto autoral · Ateliê de arquitetura residencial",
         skills: ["Design system e tokens", "Tipografia editorial", "Direção de interação com IA", "QA de acessibilidade"],
         problem:
           "Site de ateliê de arquitetura pequeno tem um risco específico: ou fica parecido com portal de imobiliária, com grade de fotos e preço, ou fica barulhento demais, tentando parecer uma agência grande. Nenhum dos dois combina com um ateliê que entrega poucas casas por ano, com tempo para cada detalhe.\n\nO desafio autoral era resolver isso com calma visual de verdade: uma identidade construída a partir de uma paleta curta e nomeada, de uma escala de tipografia editorial, e não de componentes genéricos de template.",
@@ -777,16 +777,16 @@ Como evolução, caberia tratar os pontos médios e baixos já mapeados no QA (c
     },
     altiva: {
       name: "ALTIVA",
-      title: "Site de portfólio para arquitetura de alto padrão",
-      summary: "Site de portfólio para um escritório fictício de arquitetura e engenharia residencial, desenhado em 15 telas aprovadas antes do código e validado em duas rodadas de QA antes de ir ao ar.",
+      title: "Arquitetura e engenharia residencial de alto padrão",
+      summary: "Escritório fictício de arquitetura e engenharia residencial de alto padrão, desenhado em 15 telas aprovadas antes do código e validado em duas rodadas de QA antes de ir ao ar.",
       description:
-        "Site de portfólio para a ALTIVA, escritório fictício de arquitetura e engenharia residencial de alto padrão. O projeto partiu de uma especificação de identidade escrita, passou por 15 telas de design aprovadas (computador e celular), foi implementado em Next.js e TypeScript, e passou por validação de UX e por QA de segurança e funcionamento antes de publicar, além de duas rodadas de ajuste já com o site no ar.",
+        "ALTIVA é um escritório fictício de arquitetura e engenharia residencial de alto padrão. O projeto partiu de uma especificação de identidade escrita, passou por 15 telas de design aprovadas (computador e celular), foi implementado em Next.js e TypeScript, e passou por validação de UX e por QA de segurança e funcionamento antes de publicar, além de duas rodadas de ajuste já com o site no ar.",
       tags: ["Design System", "Acessibilidade", "Arquitetura"],
       imageAlt: "Tela inicial do site da ALTIVA, com a foto de uma residência ao entardecer e a frase 'Obras que impõem presença'",
       caseStudy: {
-        heroSubtitle: "Site de portfólio para um escritório fictício de arquitetura e engenharia residencial",
+        heroSubtitle: "Escritório fictício de arquitetura e engenharia residencial de alto padrão",
         role: "UI/UX Designer",
-        type: "Projeto autoral · Site de portfólio para arquitetura e engenharia",
+        type: "Projeto autoral · Arquitetura e engenharia residencial",
         skills: ["Especificação de design system", "Direção de interação com IA", "QA de acessibilidade", "Responsividade"],
         problem:
           "Um portfólio de arquitetura de alto padrão corre um risco específico: ou vira um catálogo genérico de imóveis, com preço e grade de fotos, ou tenta parecer uma agência de publicidade cheia de efeitos que competem com as próprias obras. Para a ALTIVA, escritório fictício de arquitetura e engenharia residencial, nenhum dos dois serviria: o site precisava impor presença visual sem imitar o produto que vende.\n\nO desafio autoral era descrever esse tom antes de desenhar qualquer tela: uma identidade de inspiração brutalista e luxuosa (fundo quase preto, dourado champanhe, tipografia em caixa alta, linhas de luz cruzando os títulos), registrada por escrito como especificação, para só depois ser desenhada e, por fim, implementada em código de produção.",
@@ -1479,17 +1479,17 @@ The redesign resulted in more readable screens, adequate touch areas, and a visu
     },
     nicolash: {
       name: "Nicolash",
-      title: "Online booking website",
+      title: "Online booking with an admin panel",
       summary:
-        "A business website that grew into a full online booking system, with an admin panel and encrypted data, from design to launch with Claude Code.",
+        "A full online booking system, with an admin panel and encrypted data, from design to launch with Claude Code.",
       description:
-        "End-to-end build with Claude Code: from a design handoff to a website with online booking, a mobile-first admin panel and data encryption, migrated from Next.js/Vercel to PHP/MySQL on HostGator to cut hosting costs.",
+        "End-to-end build with Claude Code: from a design handoff to an online booking system, a mobile-first admin panel and data encryption, migrated from Next.js/Vercel to PHP/MySQL on HostGator to cut hosting costs.",
       tags: ["Full-stack development", "Claude Code", "Product"],
       imageAlt:
         "Mockup of an online booking app for a beauty studio, with a calendar, available time slots and an admin panel.",
       caseStudy: {
         heroSubtitle:
-          "How a beauty studio went from nothing to a website with online booking and an admin panel, built from start to launch with Claude Code",
+          "How a beauty studio went from nothing to an online booking system with an admin panel, built from start to launch with Claude Code",
         note: "This case documents, in a hands-on way, a real development journey with Claude Code, from design to launch. The business name, city and figures were changed to protect the client's privacy.",
         role: "Full-stack developer",
         type: "Web development · Product",
@@ -1700,16 +1700,16 @@ As a next step, it would be worth validating the simulator with real users to ca
     },
     "atelie-cumaru": {
       name: "Ateliê Cumaru",
-      title: "Portfolio site for an architecture studio",
-      summary: "An institutional site for a fictional residential architecture studio, with a color and typography token system defined before any line of code.",
+      title: "Residential architecture studio",
+      summary: "A fictional residential architecture and interior design studio, with a color and typography token system defined before any line of code.",
       description:
-        "Portfolio site for Cumaru, a fictional residential architecture and interior design studio. The project started with color and typography tokens, went through a design stage on Claude's canvas, and was implemented in Next.js and TypeScript by Claude Code, with an accessibility QA pass before publishing.",
+        "Cumaru is a fictional residential architecture and interior design studio. The project started with color and typography tokens, went through a design stage on Claude's canvas, and was implemented in Next.js and TypeScript by Claude Code, with an accessibility QA pass before publishing.",
       tags: ["Design System", "Typography", "Architecture"],
       imageAlt: "Ateliê Cumaru's opening screen, with the CUMARU wordmark in large type and the site's opening line",
       caseStudy: {
-        heroSubtitle: "A portfolio site for a fictional residential architecture studio",
+        heroSubtitle: "A fictional residential architecture and interior design studio",
         role: "UI/UX Designer",
-        type: "Personal project · Portfolio site for an architecture studio",
+        type: "Personal project · Residential architecture studio",
         skills: ["Design systems and tokens", "Editorial typography", "Directing AI-assisted interaction", "Accessibility QA"],
         problem:
           "A small architecture studio's website carries a specific risk: it either ends up looking like a real-estate listing, with a photo grid and a price tag, or it tries too hard to look like a big agency. Neither fits a studio that delivers a handful of houses a year, with time for every detail.\n\nThe personal challenge was solving that with real visual calm: an identity built from a short, named palette and an editorial type scale, instead of generic template components.",
@@ -1795,16 +1795,16 @@ As a next step, it would be worth addressing the medium and low-severity finding
     },
     altiva: {
       name: "ALTIVA",
-      title: "Portfolio site for a high-end architecture firm",
-      summary: "A portfolio site for a fictional residential architecture and engineering firm, designed as 15 approved screens before any code and validated across two rounds of QA before launch.",
+      title: "High-end residential architecture and engineering",
+      summary: "A fictional high-end residential architecture and engineering firm, designed as 15 approved screens before any code and validated across two rounds of QA before launch.",
       description:
-        "Portfolio site for ALTIVA, a fictional high-end residential architecture and engineering firm. The project started from a written design spec, went through 15 approved design screens (desktop and mobile), was implemented in Next.js and TypeScript, and went through a UX validation pass and a security/functionality QA pass before launch, plus two rounds of owner-requested adjustments after it went live.",
+        "ALTIVA is a fictional high-end residential architecture and engineering firm. The project started from a written design spec, went through 15 approved design screens (desktop and mobile), was implemented in Next.js and TypeScript, and went through a UX validation pass and a security/functionality QA pass before launch, plus two rounds of owner-requested adjustments after it went live.",
       tags: ["Design System", "Accessibility", "Architecture"],
       imageAlt: "ALTIVA's opening screen, with a photo of a residence at dusk and the line 'Work that commands presence'",
       caseStudy: {
-        heroSubtitle: "A portfolio site for a fictional residential architecture and engineering firm",
+        heroSubtitle: "A fictional high-end residential architecture and engineering firm",
         role: "UI/UX Designer",
-        type: "Personal project · Portfolio site for an architecture and engineering firm",
+        type: "Personal project · High-end residential architecture and engineering",
         skills: ["Design system spec", "Directing AI-assisted interaction", "Accessibility QA", "Responsiveness"],
         problem:
           "A high-end architecture portfolio carries a specific risk: it either turns into a generic real-estate catalog, with a price tag and a photo grid, or it tries too hard to look like an ad agency, full of effects that compete with the work itself. For ALTIVA, a fictional residential architecture and engineering firm, neither would do: the site needed to command visual presence without imitating the product it sells.\n\nThe personal challenge was describing that tone before designing any screen: an identity with a brutalist, luxury-leaning feel (a near-black background, champagne gold, all-caps type, light lines crossing the headlines), written down as a spec first, only then designed, and only after that implemented in production code.",
