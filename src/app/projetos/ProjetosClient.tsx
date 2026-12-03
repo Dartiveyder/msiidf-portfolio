@@ -20,7 +20,7 @@ export function ProjetosClient() {
           {text.projetos.heading.title} <span className="text-primary">{text.projetos.heading.highlight}</span>
         </h1>
 
-        <div className="inline-flex items-center gap-0.5 rounded-full border border-border bg-surface-alt p-1 font-mono text-xs">
+        <div className="inline-flex items-center gap-0.5 rounded-full border border-border bg-surface-alt p-1 font-mono text-sm content:text-base">
           <button
             type="button"
             onClick={() => setCategory("produtos")}

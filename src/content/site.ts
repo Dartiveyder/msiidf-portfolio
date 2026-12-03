@@ -129,6 +129,14 @@ const projectsMeta: ProjectMeta[] = [
     externalUrl: "https://atelie-cumaru.vercel.app",
   },
   {
+    slug: "altiva",
+    category: "sites",
+    icon: "🏛️",
+    image: "/assets/altiva-cover.png",
+    tools: ["Claude", "Claude Code", "Next.js", "Vercel"],
+    externalUrl: "https://altiva-nine.vercel.app",
+  },
+  {
     slug: "msiidf",
     category: "produtos",
     icon: "/assets/msiidf-icon.png",
@@ -765,6 +773,81 @@ Antes de ir ao ar, o site passou por uma rodada de QA dedicada: navegação por 
 ## Próximos passos
 
 Como evolução, caberia tratar os pontos médios e baixos já mapeados no QA (contraste de estados inativos, metadados de compartilhamento, metas de estabilidade visual), e substituir os links de blog e redes sociais, hoje decorativos, por conteúdo real, caso o ateliê fictício ganhe uma continuação.`,
+      },
+    },
+    altiva: {
+      name: "ALTIVA",
+      title: "Site de portfólio para arquitetura de alto padrão",
+      summary: "Site de portfólio para um escritório fictício de arquitetura e engenharia residencial, desenhado em 15 telas aprovadas antes do código e validado em duas rodadas de QA antes de ir ao ar.",
+      description:
+        "Site de portfólio para a ALTIVA, escritório fictício de arquitetura e engenharia residencial de alto padrão. O projeto partiu de uma especificação de identidade escrita, passou por 15 telas de design aprovadas (computador e celular), foi implementado em Next.js e TypeScript, e passou por validação de UX e por QA de segurança e funcionamento antes de publicar, além de duas rodadas de ajuste já com o site no ar.",
+      tags: ["Design System", "Acessibilidade", "Arquitetura"],
+      imageAlt: "Tela inicial do site da ALTIVA, com a foto de uma residência ao entardecer e a frase 'Obras que impõem presença'",
+      caseStudy: {
+        heroSubtitle: "Site de portfólio para um escritório fictício de arquitetura e engenharia residencial",
+        role: "UI/UX Designer",
+        type: "Projeto autoral · Site de portfólio para arquitetura e engenharia",
+        skills: ["Especificação de design system", "Direção de interação com IA", "QA de acessibilidade", "Responsividade"],
+        problem:
+          "Um portfólio de arquitetura de alto padrão corre um risco específico: ou vira um catálogo genérico de imóveis, com preço e grade de fotos, ou tenta parecer uma agência de publicidade cheia de efeitos que competem com as próprias obras. Para a ALTIVA, escritório fictício de arquitetura e engenharia residencial, nenhum dos dois serviria: o site precisava impor presença visual sem imitar o produto que vende.\n\nO desafio autoral era descrever esse tom antes de desenhar qualquer tela: uma identidade de inspiração brutalista e luxuosa (fundo quase preto, dourado champanhe, tipografia em caixa alta, linhas de luz cruzando os títulos), registrada por escrito como especificação, para só depois ser desenhada e, por fim, implementada em código de produção.",
+        solution:
+          "A solução separou o projeto em etapas registradas por escrito, cada uma revisando a anterior. Uma especificação de design definiu a identidade completa (cores, tipografia, logotipo, estrutura das 5 páginas) e 15 telas aprovadas, entre computador e celular, incluindo estados como menu aberto, formulário preenchido e confirmação, foram desenhadas antes de qualquer linha de código de produção.\n\nA implementação em Next.js e TypeScript seguiu essa especificação à risca, registrando por escrito cada divergência proposital em relação ao design, com motivo e impacto, ao longo de 6 etapas de construção. Antes de publicar, o site passou por duas validações independentes, uma de design e UX e outra de segurança e funcionamento, e, já no ar, por duas rodadas de ajuste pedidas pela própria dona do projeto fictício, cada uma revista nos mesmos tamanhos de tela.",
+        impact: [
+          {
+            value: "15",
+            label: "Telas de design aprovadas antes do código",
+            description: "5 páginas em computador e celular, mais estados como menu, formulário e confirmação, desenhadas e aprovadas antes de qualquer linha de código de produção.",
+          },
+          {
+            value: "15",
+            label: "Achados de QA registrados antes de publicar",
+            description: "0 críticos, 0 altos, 4 médios e 11 baixos, cada um com passo de reprodução e local exato no CSS; os 4 médios foram corrigidos antes de ir ao ar.",
+          },
+          {
+            value: "2",
+            label: "Rodadas de ajuste da dona, já no ar",
+            description: "Remoção dos valores fictícios em reais do site inteiro e redesenho do hero, cada rodada revista nos mesmos tamanhos de tela antes de ser aceita.",
+          },
+        ],
+        body: `## Contexto
+
+ALTIVA é um projeto autoral e conceitual: um escritório fictício de arquitetura e engenharia residencial de alto padrão, com 8 obras de exemplo (residências, casas de praia, coberturas e um projeto comercial), identidade, clientes e valores declarados como fictícios no próprio rodapé do site.
+
+## A tela inicial
+
+A primeira tela é só uma foto de uma residência ao entardecer e a frase "Obras que impõem presença.", com dois botões (ver projetos, agendar reunião) alinhados sob uma única linha. Antes dela, numa primeira visita, uma abertura escura de poucos segundos (com opção de pular) desenha o contorno da casa em linhas de luz. No rodapé da tela, uma faixa corrida lista as 8 obras fictícias com local e área construída.
+
+![Tela inicial do site da ALTIVA, com a foto de uma residência ao entardecer e a frase "Obras que impõem presença."](/assets/altiva-cover.png)
+
+## Do design ao código
+
+Antes de qualquer tela, uma especificação de design registrou por escrito a identidade completa: paleta (fundo quase preto, dourado champanhe, madeira, uma seção "papel" com as cores invertidas), duas famílias tipográficas (Urbanist para títulos e texto, JetBrains Mono para rótulos e dados), o desenho do logotipo (uma linha de luz horizontal atravessando o primeiro A de "ALTIVA") e a estrutura de cada uma das 5 páginas (início, projetos, projeto, sobre, contato).
+
+A partir dessa especificação, 15 telas foram desenhadas e aprovadas num editor de design antes de qualquer código de produção: as 5 páginas em computador e celular, mais estados isolados como o menu em tela cheia, a galeria ampliada, o formulário preenchido e a tela de confirmação. Cada tela aprovada virou a referência de marcação, texto e comportamento para a implementação em Next.js e TypeScript.
+
+![Página de projetos da ALTIVA, com placar recalculado por filtro e alternância entre galeria e lista](/assets/altiva-projetos.png)
+
+Como todo site real, a implementação encontrou pontos em que o design aprovado não previa um caso de tela: por exemplo, o botão "voltar ao topo" flutuante do design foi movido para dentro do cabeçalho, porque um botão sempre flutuante sobre o conteúdo cobriria algum dado em alguma largura de tela; e as letras do menu em tela cheia foram reduzidas no computador, porque no design elas cortavam o texto "Experiência" e empurravam o botão para fora da tela em notebooks comuns (1366x657). Cada uma dessas divergências foi registrada por escrito, com o motivo e o impacto, para a dona decidir o que validar e o que ajustar.
+
+## QA de design e acessibilidade
+
+Antes de publicar, uma validação de UX comparou o site implementado com o design aprovado, página por página, em três larguras de tela. Ela também mediu o contraste de texto sobre as fotos reais, já que uma foto real quase sempre se comporta diferente de uma ilustração de design: o sobretítulo dourado do hero, por exemplo, media só 1,37:1 de contraste contra o céu claro ao fundo em telas de notebook (1366x657), bem abaixo do mínimo de 4,5:1 exigido pelo WCAG AA. O ajuste (escurecer só a faixa atrás do texto, sem escurecer a foto inteira) foi aplicado e reconferido nos mesmos tamanhos antes de seguir para a próxima etapa.
+
+![Capa da página de projeto da ALTIVA, com a ficha técnica da Residência Âmbar sobre a foto da obra](/assets/altiva-detalhe.png)
+
+## QA de segurança e funcionamento
+
+Depois da validação de design, uma segunda rodada de QA, dedicada a segurança e funcionamento, testou as 5 rotas por mouse, roda do mouse, toque emulado e teclado. O veredito foi "aprovado com ressalvas": nenhum achado crítico ou alto, 4 achados médios e 11 baixos, cada um com os passos exatos para reproduzir e o trecho de CSS responsável. Entre os médios: os botões do hero ficavam achatados a 20px de altura em telas de tablet (entre 768 e 1100px de largura), e uma amostra de material (metal) aparecia como um retângulo liso por um conflito de especificidade no CSS. Os 4 médios foram corrigidos antes de a dona decidir publicar; os 11 baixos ficaram documentados como pendência.
+
+![Versão mobile da tela inicial da ALTIVA, com a foto da residência e os dois botões empilhados](/assets/altiva-mobile.png)
+
+## Ajustes pedidos pela dona
+
+Já com o site no ar, a dona do projeto fictício pediu duas rodadas de ajuste, cada uma revista nos mesmos tamanhos de tela antes de ser aceita. Na primeira, todo valor em reais saiu do site (faixa de dados do hero, "Valor entregue" por obra, placar da página de projetos, ficha técnica), substituído por área construída, já que um portfólio de obra não precisava expor preço nenhum. Na segunda, o hero foi reduzido a só foto e frase, a faixa corrida perdeu o botão de pausa, e um botão flutuante de "voltar ao topo" foi adicionado a todas as páginas, programado para subir ou se esconder sempre que estivesse prestes a cobrir outro botão ou conteúdo do rodapé.
+
+## Próximos passos
+
+Como evolução, caberia tratar os 11 achados baixos já documentados no QA de segurança e funcionamento (entre eles: metadados de compartilhamento e sitemap ausentes, um número grande causando rolagem horizontal em telas estreitas por regra de espaçamento de texto do WCAG, e a faixa corrida sem uma forma de pausar por teclado ou toque, hoje só por mouse), e repetir esse mesmo processo de design e QA para as 7 obras que ainda não têm uma página de projeto própria.`,
       },
     },
     msiidf: {
@@ -1708,6 +1791,81 @@ Before going live, the site went through a dedicated QA pass: navigation by mous
 ## Next steps
 
 As a next step, it would be worth addressing the medium and low-severity findings already mapped in QA (contrast on inactive states, sharing metadata, visual-stability targets), and replacing the blog and social links, decorative for now, with real content, should this fictional studio get a continuation.`,
+      },
+    },
+    altiva: {
+      name: "ALTIVA",
+      title: "Portfolio site for a high-end architecture firm",
+      summary: "A portfolio site for a fictional residential architecture and engineering firm, designed as 15 approved screens before any code and validated across two rounds of QA before launch.",
+      description:
+        "Portfolio site for ALTIVA, a fictional high-end residential architecture and engineering firm. The project started from a written design spec, went through 15 approved design screens (desktop and mobile), was implemented in Next.js and TypeScript, and went through a UX validation pass and a security/functionality QA pass before launch, plus two rounds of owner-requested adjustments after it went live.",
+      tags: ["Design System", "Accessibility", "Architecture"],
+      imageAlt: "ALTIVA's opening screen, with a photo of a residence at dusk and the line 'Work that commands presence'",
+      caseStudy: {
+        heroSubtitle: "A portfolio site for a fictional residential architecture and engineering firm",
+        role: "UI/UX Designer",
+        type: "Personal project · Portfolio site for an architecture and engineering firm",
+        skills: ["Design system spec", "Directing AI-assisted interaction", "Accessibility QA", "Responsiveness"],
+        problem:
+          "A high-end architecture portfolio carries a specific risk: it either turns into a generic real-estate catalog, with a price tag and a photo grid, or it tries too hard to look like an ad agency, full of effects that compete with the work itself. For ALTIVA, a fictional residential architecture and engineering firm, neither would do: the site needed to command visual presence without imitating the product it sells.\n\nThe personal challenge was describing that tone before designing any screen: an identity with a brutalist, luxury-leaning feel (a near-black background, champagne gold, all-caps type, light lines crossing the headlines), written down as a spec first, only then designed, and only after that implemented in production code.",
+        solution:
+          "The solution split the project into written stages, each one reviewing the last. A design spec defined the full identity (colors, typography, logo, the structure of all 5 pages), and 15 approved screens, desktop and mobile, including states like the full-screen menu, a filled-in form, and a confirmation screen, were designed before any production code.\n\nThe Next.js and TypeScript implementation followed that spec closely, documenting every deliberate divergence from the design, with its reason and impact, across 6 build stages. Before launch, the site went through two independent validation passes, one for design and UX and one for security and functionality, and, once live, two rounds of adjustments requested by the fictional project's own owner, each retested at the same screen sizes.",
+        impact: [
+          {
+            value: "15",
+            label: "Design screens approved before code",
+            description: "5 pages in desktop and mobile, plus states like the menu, the form and confirmation, designed and approved before a single line of production code.",
+          },
+          {
+            value: "15",
+            label: "QA findings logged before launch",
+            description: "0 critical, 0 high, 4 medium and 11 low, each with reproduction steps and the exact spot in the CSS; the 4 medium findings were fixed before going live.",
+          },
+          {
+            value: "2",
+            label: "Owner-requested adjustment rounds, post-launch",
+            description: "Removing every fictional currency value site-wide and redesigning the hero, each round retested at the same screen sizes before being accepted.",
+          },
+        ],
+        body: `## Context
+
+ALTIVA is a personal, conceptual project: a fictional high-end residential architecture and engineering firm, with 8 example projects (houses, beach houses, penthouses and one commercial build), whose identity, clients and figures are declared fictional right in the site's own footer.
+
+## The opening screen
+
+The first screen is just a photo of a residence at dusk and the line "Work that commands presence.", with two buttons (view projects, book a meeting) aligned on a single row. Before that, on a first visit, a brief dark intro (skippable) draws the outline of the house in lines of light. Along the bottom of the screen, a running ticker lists the 8 fictional projects with their location and built area.
+
+![ALTIVA's opening screen, with a photo of a residence at dusk and the line "Work that commands presence."](/assets/altiva-cover.png)
+
+## From design to code
+
+Before any screen, a written design spec captured the full identity: the palette (a near-black background, champagne gold, wood, and a "paper" section with inverted colors), two typefaces (Urbanist for headlines and body text, JetBrains Mono for labels and data), the logo (a horizontal line of light crossing the first A in "ALTIVA"), and the structure of each of the 5 pages (home, projects, project, about, contact).
+
+From that spec, 15 screens were designed and approved in a design editor before any production code: the 5 pages in desktop and mobile, plus isolated states like the full-screen menu, the expanded gallery, a filled-in form, and a confirmation screen. Each approved screen became the reference for markup, copy and behavior for the Next.js and TypeScript implementation.
+
+![ALTIVA's projects page, with a scoreboard that recalculates per filter and a gallery/list toggle](/assets/altiva-projetos.png)
+
+Like any real build, implementation found spots where the approved design hadn't accounted for a given screen size: for example, the design's floating "back to top" button moved inside the header instead, since an always-floating button would end up covering some piece of content at some screen width; and the full-screen menu's letter size was reduced on desktop, since in the design it clipped the word "Experiência" and pushed the button off-screen on common laptop sizes (1366x657). Every one of these divergences was written down, with its reason and its impact, for the owner to decide what to accept and what to adjust.
+
+## Design and accessibility QA
+
+Before launch, a UX validation pass compared the built site against the approved design, page by page, at three screen widths. It also measured text contrast against the real photos, since a real photo almost always behaves differently from a design illustration: the hero's gold overline, for instance, measured only a 1.37:1 contrast ratio against the bright sky behind it on laptop screens (1366x657), well under the 4.5:1 minimum required by WCAG AA. The fix (darkening just the strip behind the text, not the whole photo) was applied and re-measured at the same sizes before moving to the next stage.
+
+![ALTIVA's project detail cover, with the Residência Âmbar spec sheet over a photo of the build](/assets/altiva-detalhe.png)
+
+## Security and functionality QA
+
+After the design validation, a second QA pass, dedicated to security and functionality, tested all 5 routes by mouse, mouse wheel, emulated touch and keyboard. The verdict was "approved with reservations": no critical or high-severity findings, 4 medium and 11 low, each with exact reproduction steps and the responsible CSS line. Among the medium findings: the hero's buttons collapsed to a 20px height on tablet-sized screens (between 768 and 1100px wide), and a material swatch (metal) rendered as a flat rectangle due to a CSS specificity conflict. The 4 medium findings were fixed before the owner decided to publish; the 11 low findings were logged as a backlog.
+
+![Mobile version of ALTIVA's opening screen, with the residence photo and the two buttons stacked](/assets/altiva-mobile.png)
+
+## Owner-requested adjustments
+
+Once the site was live, the fictional project's owner requested two rounds of adjustments, each retested at the same screen sizes before being accepted. In the first, every value in local currency left the site (the hero's data strip, a per-project "value delivered" figure, the projects page scoreboard, the spec sheet), replaced by built area instead, since a portfolio of built work didn't need to expose a single price. In the second, the hero was reduced to just the photo and the line, the running ticker lost its pause button, and a floating "back to top" button was added to every page, programmed to rise or hide itself whenever it was about to cover another button or the footer's content.
+
+## Next steps
+
+As a next step, it would be worth addressing the 11 low-severity findings already logged in the security and functionality QA (among them: missing sharing metadata and a sitemap, a large number causing horizontal scroll on narrow screens under WCAG's text-spacing rule, and the running ticker still having no way to pause by keyboard or touch, only by mouse), and repeating this same design-and-QA process for the 7 projects that don't yet have their own project page.`,
       },
     },
     msiidf: {
