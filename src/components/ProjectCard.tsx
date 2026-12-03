@@ -190,17 +190,21 @@ export function ProjectCard({
       }`}
     >
       <div className="w-full min-w-0 content:min-w-[300px] content:flex-1 content:basis-[380px]">
-        <Thumbnail image={image} name={name ?? title} rounded="rounded-[14px]" />
+        <Link href={resolvedHref} className="block no-underline">
+          <Thumbnail image={image} name={name ?? title} rounded="rounded-[14px]" />
+        </Link>
       </div>
       <div className="w-full min-w-0 content:min-w-[300px] content:flex-1 content:basis-[380px]">
         <div className="mb-5 flex items-center gap-4">
           <Icon icon={icon} size="h-11 w-11 rounded-xl text-xl" />
           <div className="h-px flex-1 bg-border" />
         </div>
-        <h3 className="m-0 mb-3.5 font-display text-2xl font-bold text-text content:text-3xl">{title}</h3>
-        <p className="m-0 mb-4 w-full box-border font-body text-base leading-[1.6] text-text-body">
-          {description}
-        </p>
+        <Link href={resolvedHref} className="block no-underline">
+          <h3 className="m-0 mb-3.5 font-display text-2xl font-bold text-text content:text-3xl">{title}</h3>
+          <p className="m-0 mb-4 w-full box-border font-body text-base leading-[1.6] text-text-body">
+            {description}
+          </p>
+        </Link>
         <div className="flex flex-wrap items-center gap-6">
           <Link
             href={resolvedHref}

@@ -3,6 +3,7 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { ProjectCard } from "@/components/ProjectCard";
 import { PasswordGateButton } from "@/components/PasswordGateButton";
 import { Reveal } from "@/components/Reveal";
@@ -80,12 +81,15 @@ export function ProjetoDetalheClient({ slug }: { slug: string }) {
   const text = getSiteText(lang);
   const { projetoDetalhe } = text;
   const project = getProject(lang, slug);
+  const searchParams = useSearchParams();
+  const aba = searchParams.get("aba");
+  const backHref = aba === "produtos" || aba === "sites" ? `/projetos?aba=${aba}` : "/projetos";
 
   if (!project) {
     return (
       <section className="px-5 py-[170px] text-center content:px-12">
         <h1 className="font-display text-xl font-bold text-text content:text-2xl">{projetoDetalhe.notFoundTitle}</h1>
-        <Link href="/projetos" className="font-mono text-sm text-primary no-underline">
+        <Link href={backHref} className="font-mono text-sm text-primary no-underline">
           {projetoDetalhe.notFoundBack}
         </Link>
       </section>
@@ -102,7 +106,7 @@ export function ProjetoDetalheClient({ slug }: { slug: string }) {
     <>
       <section className="mx-auto max-w-[1000px] px-5 pt-[164px] content:px-12 content:pt-[180px]">
         <Link
-          href="/projetos"
+          href={backHref}
           className="font-mono text-xs font-semibold tracking-[0.04em] text-primary no-underline"
         >
           {projetoDetalhe.back}

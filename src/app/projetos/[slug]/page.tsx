@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { getProject } from "@/content/site";
 import { ProjetoDetalheClient } from "./ProjetoDetalheClient";
 
@@ -22,5 +23,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function ProjetoDetalhePage({ params }: PageProps) {
   const { slug } = await params;
-  return <ProjetoDetalheClient slug={slug} />;
+  return (
+    <Suspense>
+      <ProjetoDetalheClient slug={slug} />
+    </Suspense>
+  );
 }

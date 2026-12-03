@@ -1,16 +1,25 @@
 "use client";
 
-import { useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import { ProjectCard } from "@/components/ProjectCard";
 import { Reveal } from "@/components/Reveal";
 import { useLanguage } from "@/components/LanguageProvider";
 import { getProjects, getSiteText } from "@/content/site";
 
+type Category = "produtos" | "sites";
+
+function isCategory(value: string | null): value is Category {
+  return value === "produtos" || value === "sites";
+}
+
 export function ProjetosClient() {
   const { lang } = useLanguage();
   const text = getSiteText(lang);
   const projects = getProjects(lang);
-  const [category, setCategory] = useState<"produtos" | "sites">("produtos");
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const category: Category = isCategory(searchParams.get("aba")) ? (searchParams.get("aba") as Category) : "produtos";
+  const setCategory = (next: Category) => router.replace(`/projetos?aba=${next}`, { scroll: false });
   const filteredProjects = projects.filter((project) => project.category === category);
 
   return (
@@ -49,6 +58,7 @@ export function ProjetosClient() {
               variant="row"
               reverse={i % 2 === 1}
               slug={project.slug}
+              href={`/projetos/${project.slug}?aba=${category}`}
               icon={project.icon}
               name={project.name}
               title={project.title}

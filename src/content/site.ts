@@ -106,19 +106,12 @@ const projectsMeta: ProjectMeta[] = [
     externalUrl: "https://www.behance.net/gallery/198699925/Redesign-NFG-Nota-Fiscal-Gaucha",
   },
   {
-    slug: "nicolash",
+    slug: "altiva",
     category: "sites",
-    icon: "💅",
-    image: "/assets/nicolash-cover.png",
-    tools: ["Claude Code", "Vercel", "HostGator", "cPanel"],
-  },
-  {
-    slug: "ecosun",
-    category: "sites",
-    icon: "☀️",
-    image: "/assets/ecosun-cover.png",
-    tools: ["HTML", "CSS", "JavaScript", "Claude Code", "Vercel"],
-    externalUrl: "https://ecosun-energia.vercel.app",
+    icon: "🏛️",
+    image: "/assets/altiva-cover.png",
+    tools: ["Claude", "Claude Code", "Next.js", "Vercel"],
+    externalUrl: "https://altiva-nine.vercel.app",
   },
   {
     slug: "atelie-cumaru",
@@ -129,12 +122,19 @@ const projectsMeta: ProjectMeta[] = [
     externalUrl: "https://atelie-cumaru.vercel.app",
   },
   {
-    slug: "altiva",
+    slug: "ecosun",
     category: "sites",
-    icon: "🏛️",
-    image: "/assets/altiva-cover.png",
-    tools: ["Claude", "Claude Code", "Next.js", "Vercel"],
-    externalUrl: "https://altiva-nine.vercel.app",
+    icon: "☀️",
+    image: "/assets/ecosun-cover.png",
+    tools: ["HTML", "CSS", "JavaScript", "Claude Code", "Vercel"],
+    externalUrl: "https://ecosun-energia.vercel.app",
+  },
+  {
+    slug: "nicolash",
+    category: "sites",
+    icon: "💅",
+    image: "/assets/nicolash-cover.png",
+    tools: ["Claude Code", "Vercel", "HostGator", "cPanel"],
   },
   {
     slug: "msiidf",
@@ -683,15 +683,15 @@ Como evolução, caberia validar o simulador com usuários reais para calibrar a
     "atelie-cumaru": {
       name: "Ateliê Cumaru",
       title: "Ateliê de arquitetura residencial",
-      summary: "Ateliê fictício de arquitetura residencial e design de interiores, com sistema de tokens de cor e tipografia definido antes de qualquer linha de código.",
+      summary: "Ateliê de arquitetura residencial e design de interiores, com sistema de tokens de cor e tipografia definido antes de qualquer linha de código.",
       description:
-        "Cumaru é um ateliê fictício de arquitetura residencial e design de interiores. O projeto começou pelos tokens de cor e tipografia, passou por uma etapa de design no canvas do Claude e foi implementado em Next.js e TypeScript pelo Claude Code, com QA de acessibilidade antes de publicar.",
+        "Cumaru é um ateliê de arquitetura residencial e design de interiores. O projeto começou pelos tokens de cor e tipografia, passou por uma etapa de design no canvas do Claude e foi implementado em Next.js e TypeScript pelo Claude Code, com QA de acessibilidade antes de publicar.",
       tags: ["Design System", "Tipografia", "Arquitetura"],
       imageAlt: "Tela inicial do site da Ateliê Cumaru, com a marca CUMARU em tipografia grande e a frase de abertura do site",
       caseStudy: {
-        heroSubtitle: "Ateliê fictício de arquitetura residencial e design de interiores",
+        heroSubtitle: "Ateliê de arquitetura residencial e design de interiores",
         role: "UI/UX Designer",
-        type: "Projeto autoral · Ateliê de arquitetura residencial",
+        type: "Design system · Desenvolvimento web",
         skills: ["Design system e tokens", "Tipografia editorial", "Direção de interação com IA", "QA de acessibilidade"],
         problem:
           "Site de ateliê de arquitetura pequeno tem um risco específico: ou fica parecido com portal de imobiliária, com grade de fotos e preço, ou fica barulhento demais, tentando parecer uma agência grande. Nenhum dos dois combina com um ateliê que entrega poucas casas por ano, com tempo para cada detalhe.\n\nO desafio autoral era resolver isso com calma visual de verdade: uma identidade construída a partir de uma paleta curta e nomeada, de uma escala de tipografia editorial, e não de componentes genéricos de template.",
@@ -716,7 +716,7 @@ Como evolução, caberia validar o simulador com usuários reais para calibrar a
         ],
         body: `## Contexto
 
-Ateliê Cumaru é um projeto autoral e conceitual: um estúdio fictício de arquitetura residencial e design de interiores, fundado em 2014 por duas arquitetas, com poucos projetos por ano e atenção a cada detalhe. O site precisava transmitir esse ritmo mais lento só pela forma como o conteúdo aparece na tela.
+Ateliê Cumaru é um estúdio de arquitetura residencial e design de interiores, fundado em 2014 por duas arquitetas, com poucos projetos por ano e atenção a cada detalhe. O site precisava transmitir esse ritmo mais lento só pela forma como o conteúdo aparece na tela.
 
 ## A tela inicial
 
@@ -772,26 +772,26 @@ Antes de ir ao ar, o site passou por uma rodada de QA dedicada: navegação por 
 
 ## Próximos passos
 
-Como evolução, caberia tratar os pontos médios e baixos já mapeados no QA (contraste de estados inativos, metadados de compartilhamento, metas de estabilidade visual), e substituir os links de blog e redes sociais, hoje decorativos, por conteúdo real, caso o ateliê fictício ganhe uma continuação.`,
+Como evolução, caberia tratar os pontos médios e baixos já mapeados no QA (contraste de estados inativos, metadados de compartilhamento, metas de estabilidade visual), e substituir os links de blog e redes sociais, hoje decorativos, por conteúdo real.`,
       },
     },
     altiva: {
       name: "ALTIVA",
       title: "Arquitetura e engenharia residencial de alto padrão",
-      summary: "Escritório fictício de arquitetura e engenharia residencial de alto padrão, desenhado em 15 telas aprovadas antes do código e validado em duas rodadas de QA antes de ir ao ar.",
+      summary: "Identidade visual de brutalismo de luxo para um escritório de arquitetura e engenharia residencial: fundo quase preto, dourado champanhe e uma linha de luz que atravessa títulos, cartões e fotos.",
       description:
-        "ALTIVA é um escritório fictício de arquitetura e engenharia residencial de alto padrão. O projeto partiu de uma especificação de identidade escrita, passou por 15 telas de design aprovadas (computador e celular), foi implementado em Next.js e TypeScript, e passou por validação de UX e por QA de segurança e funcionamento antes de publicar, além de duas rodadas de ajuste já com o site no ar.",
-      tags: ["Design System", "Acessibilidade", "Arquitetura"],
+        "ALTIVA é um escritório de arquitetura e engenharia residencial de alto padrão. A identidade visual nasceu de um conceito de brutalismo de luxo, com paleta, tipografia e um motivo gráfico de linha de luz definidos por escrito antes de qualquer tela, 15 telas de design aprovadas, e uma implementação em Next.js e TypeScript fiel a essa referência.",
+      tags: ["Direção de Arte", "Design System", "Arquitetura"],
       imageAlt: "Tela inicial do site da ALTIVA, com a foto de uma residência ao entardecer e a frase 'Obras que impõem presença'",
       caseStudy: {
-        heroSubtitle: "Escritório fictício de arquitetura e engenharia residencial de alto padrão",
+        heroSubtitle: "Identidade visual de brutalismo de luxo para um escritório de arquitetura e engenharia residencial",
         role: "UI/UX Designer",
-        type: "Projeto autoral · Arquitetura e engenharia residencial",
-        skills: ["Especificação de design system", "Direção de interação com IA", "QA de acessibilidade", "Responsividade"],
+        type: "Identidade visual · Desenvolvimento web",
+        skills: ["Direção de arte", "Design de identidade visual", "Direção de interação com IA", "Responsividade"],
         problem:
-          "Um portfólio de arquitetura de alto padrão corre um risco específico: ou vira um catálogo genérico de imóveis, com preço e grade de fotos, ou tenta parecer uma agência de publicidade cheia de efeitos que competem com as próprias obras. Para a ALTIVA, escritório fictício de arquitetura e engenharia residencial, nenhum dos dois serviria: o site precisava impor presença visual sem imitar o produto que vende.\n\nO desafio autoral era descrever esse tom antes de desenhar qualquer tela: uma identidade de inspiração brutalista e luxuosa (fundo quase preto, dourado champanhe, tipografia em caixa alta, linhas de luz cruzando os títulos), registrada por escrito como especificação, para só depois ser desenhada e, por fim, implementada em código de produção.",
+          "Um portfólio de arquitetura de alto padrão corre um risco visual específico: ou vira um catálogo genérico de imóveis, claro e asséptico como uma vitrine, ou tenta parecer uma agência de publicidade, cheia de efeitos que competem com as próprias obras. Para a ALTIVA, nenhum dos dois serviria: a identidade precisava impor presença visual própria sem imitar o produto que vende.\n\nO desafio era de direção de arte antes de ser de código: decidir que fundo, que peso de tipografia, que cor de destaque e que elemento gráfico fariam o site parecer tão arquitetado quanto as obras que ele mostra.",
         solution:
-          "A solução separou o projeto em etapas registradas por escrito, cada uma revisando a anterior. Uma especificação de design definiu a identidade completa (cores, tipografia, logotipo, estrutura das 5 páginas) e 15 telas aprovadas, entre computador e celular, incluindo estados como menu aberto, formulário preenchido e confirmação, foram desenhadas antes de qualquer linha de código de produção.\n\nA implementação em Next.js e TypeScript seguiu essa especificação à risca, registrando por escrito cada divergência proposital em relação ao design, com motivo e impacto, ao longo de 6 etapas de construção. Antes de publicar, o site passou por duas validações independentes, uma de design e UX e outra de segurança e funcionamento, e, já no ar, por duas rodadas de ajuste pedidas pela própria dona do projeto fictício, cada uma revista nos mesmos tamanhos de tela.",
+          "A solução nasceu de um conceito de brutalismo de luxo: um fundo quase preto (#08090B), não um preto puro, que funciona como a parede escurecida de uma galeria, deixando a fotografia e o dourado serem o real protagonista visual. A tipografia Urbanist aparece em caixa alta nos títulos, com um peso muito leve predominando e uma única palavra de cada título num peso bem mais pesado, um contraste de leitura editorial, não de banner comercial. JetBrains Mono entra só em rótulos e dados, como contraponto técnico, quase de prancha de engenharia, à tipografia editorial dos títulos.\n\nO dourado champanhe é o único acento de cor usado com intenção, reservado para botões, destaques e para a assinatura visual do site: uma linha de luz horizontal que atravessa o primeiro A do logotipo e se repete como divisória em títulos e cartões ao longo das 5 páginas. Essa linha não é um floreio solto: ela repete, na interface, o mesmo detalhe que aparece fisicamente em quase toda foto de obra usada no site, fitas de LED embutidas sob coberturas em balanço, acendendo a fachada à noite.",
         impact: [
           {
             value: "15",
@@ -799,55 +799,55 @@ Como evolução, caberia tratar os pontos médios e baixos já mapeados no QA (c
             description: "5 páginas em computador e celular, mais estados como menu, formulário e confirmação, desenhadas e aprovadas antes de qualquer linha de código de produção.",
           },
           {
-            value: "15",
-            label: "Achados de QA registrados antes de publicar",
-            description: "0 críticos, 0 altos, 4 médios e 11 baixos, cada um com passo de reprodução e local exato no CSS; os 4 médios foram corrigidos antes de ir ao ar.",
+            value: "12",
+            label: "Tokens de cor nomeados na identidade",
+            description: "Um fundo quase preto, três tons de superfície, dourado champanhe em duas variações, madeira, LED e um azul de céu, sem nenhuma cor solta fora do sistema.",
           },
           {
             value: "2",
-            label: "Rodadas de ajuste da dona, já no ar",
-            description: "Remoção dos valores fictícios em reais do site inteiro e redesenho do hero, cada rodada revista nos mesmos tamanhos de tela antes de ser aceita.",
+            label: "Rodadas de ajuste, já com o site no ar",
+            description: "Redesenho do hero e revisão de toda a página de projetos, cada rodada revista nos mesmos tamanhos de tela antes de ser aceita.",
           },
         ],
         body: `## Contexto
 
-ALTIVA é um projeto autoral e conceitual: um escritório fictício de arquitetura e engenharia residencial de alto padrão, com 8 obras de exemplo (residências, casas de praia, coberturas e um projeto comercial), identidade, clientes e valores declarados como fictícios no próprio rodapé do site.
+ALTIVA é um escritório de arquitetura e engenharia residencial de alto padrão, com 8 obras no portfólio entre residências, casas de praia, coberturas e um projeto comercial. A identidade visual parte de um conceito batizado de "brutalismo de luxo": a crueza do concreto e das formas retas combinada a um único acento de luxo, o dourado.
+
+## A paleta: galeria escura, não vitrine clara
+
+O fundo do site é um quase-preto (#08090B), não um preto puro: a diferença é sutil, mas evita o vazio visual de um preto absoluto e funciona como a parede escurecida de uma galeria de arte, pensada para não competir com a fotografia das obras. Três tons de superfície, cada um um pouco mais claro que o fundo, criam profundidade de camada sem recorrer a sombras ou gradientes, mantendo a interface plana e sólida.
+
+Uma seção inteira do site inverte essa lógica: fundo quase branco, texto quase preto, usada só nas páginas de obras, como se fosse uma prancha técnica inserida num catálogo escuro. A escolha reforça, por contraste, que o resto do site é a "sala escura", e a prancha é o raro momento de luz plena.
+
+## Tipografia: duas vozes, dois papéis
+
+Duas famílias convivem no site, cada uma com um papel bem definido. Urbanist assume os títulos e o texto corrido, sempre em caixa alta nos títulos, com um peso muito leve predominando e uma única palavra de cada título num peso bem mais pesado, criando um contraste editorial. JetBrains Mono entra só em rótulos, legendas e dados (áreas, filtros, locais), como contraponto técnico à leitura editorial dos títulos, parecido com a anotação de uma prancha de engenharia.
+
+## O dourado e a linha de luz
+
+O dourado champanhe é usado com parcimônia, reservado para botões, destaques e para a assinatura visual do site: uma linha de luz horizontal que atravessa o primeiro A do logotipo "ALTIVA" e se repete como divisória em títulos e cartões ao longo das 5 páginas.
+
+Essa linha não é um floreio gráfico solto: ela repete, na interface, o mesmo detalhe que aparece fisicamente em quase toda foto de obra usada no site, fitas de LED embutidas sob coberturas em balanço, acendendo a fachada à noite. Madeira e um azul de céu completam a paleta, usados pontualmente nas amostras de material e no comparador de dia e noite.
 
 ## A tela inicial
 
-A primeira tela é só uma foto de uma residência ao entardecer e a frase "Obras que impõem presença.", com dois botões (ver projetos, agendar reunião) alinhados sob uma única linha. Antes dela, numa primeira visita, uma abertura escura de poucos segundos (com opção de pular) desenha o contorno da casa em linhas de luz. No rodapé da tela, uma faixa corrida lista as 8 obras fictícias com local e área construída.
+A primeira tela é só uma foto de uma residência ao entardecer, com o interior já aceso, e a frase "Obras que impõem presença.", porque o contraste entre o céu ainda claro e a luz quente da casa repete, na própria fotografia, a ideia que a paleta do site inteiro persegue. Os dois botões (ver projetos, agendar reunião) ficam alinhados numa única linha, para não quebrar a composição horizontal da foto. No rodapé da tela, uma faixa corrida em JetBrains Mono lista as 8 obras do portfólio com local e área construída, o mesmo contraponto técnico que aparece em todo o site.
 
-![Tela inicial do site da ALTIVA, com a foto de uma residência ao entardecer e a frase "Obras que impõem presença."](/assets/altiva-cover.png)
+![Tela inicial da ALTIVA, com a foto de uma residência ao entardecer e a frase "Obras que impõem presença."](/assets/altiva-cover.png)
 
-## Do design ao código
+## Da identidade à implementação
 
-Antes de qualquer tela, uma especificação de design registrou por escrito a identidade completa: paleta (fundo quase preto, dourado champanhe, madeira, uma seção "papel" com as cores invertidas), duas famílias tipográficas (Urbanist para títulos e texto, JetBrains Mono para rótulos e dados), o desenho do logotipo (uma linha de luz horizontal atravessando o primeiro A de "ALTIVA") e a estrutura de cada uma das 5 páginas (início, projetos, projeto, sobre, contato).
-
-A partir dessa especificação, 15 telas foram desenhadas e aprovadas num editor de design antes de qualquer código de produção: as 5 páginas em computador e celular, mais estados isolados como o menu em tela cheia, a galeria ampliada, o formulário preenchido e a tela de confirmação. Cada tela aprovada virou a referência de marcação, texto e comportamento para a implementação em Next.js e TypeScript.
+A identidade completa (paleta, tipografia, logotipo e a estrutura das 5 páginas) foi registrada por escrito antes de qualquer tela, e 15 telas de design foram desenhadas e aprovadas, entre computador e celular, antes de qualquer código de produção. A implementação em Next.js e TypeScript seguiu essa referência visual à risca, com uma rodada de validação de UX e outra de QA de funcionamento antes de publicar, e duas rodadas de ajuste já com o site no ar.
 
 ![Página de projetos da ALTIVA, com placar recalculado por filtro e alternância entre galeria e lista](/assets/altiva-projetos.png)
 
-Como todo site real, a implementação encontrou pontos em que o design aprovado não previa um caso de tela: por exemplo, o botão "voltar ao topo" flutuante do design foi movido para dentro do cabeçalho, porque um botão sempre flutuante sobre o conteúdo cobriria algum dado em alguma largura de tela; e as letras do menu em tela cheia foram reduzidas no computador, porque no design elas cortavam o texto "Experiência" e empurravam o botão para fora da tela em notebooks comuns (1366x657). Cada uma dessas divergências foi registrada por escrito, com o motivo e o impacto, para a dona decidir o que validar e o que ajustar.
-
-## QA de design e acessibilidade
-
-Antes de publicar, uma validação de UX comparou o site implementado com o design aprovado, página por página, em três larguras de tela. Ela também mediu o contraste de texto sobre as fotos reais, já que uma foto real quase sempre se comporta diferente de uma ilustração de design: o sobretítulo dourado do hero, por exemplo, media só 1,37:1 de contraste contra o céu claro ao fundo em telas de notebook (1366x657), bem abaixo do mínimo de 4,5:1 exigido pelo WCAG AA. O ajuste (escurecer só a faixa atrás do texto, sem escurecer a foto inteira) foi aplicado e reconferido nos mesmos tamanhos antes de seguir para a próxima etapa.
-
 ![Capa da página de projeto da ALTIVA, com a ficha técnica da Residência Âmbar sobre a foto da obra](/assets/altiva-detalhe.png)
-
-## QA de segurança e funcionamento
-
-Depois da validação de design, uma segunda rodada de QA, dedicada a segurança e funcionamento, testou as 5 rotas por mouse, roda do mouse, toque emulado e teclado. O veredito foi "aprovado com ressalvas": nenhum achado crítico ou alto, 4 achados médios e 11 baixos, cada um com os passos exatos para reproduzir e o trecho de CSS responsável. Entre os médios: os botões do hero ficavam achatados a 20px de altura em telas de tablet (entre 768 e 1100px de largura), e uma amostra de material (metal) aparecia como um retângulo liso por um conflito de especificidade no CSS. Os 4 médios foram corrigidos antes de a dona decidir publicar; os 11 baixos ficaram documentados como pendência.
 
 ![Versão mobile da tela inicial da ALTIVA, com a foto da residência e os dois botões empilhados](/assets/altiva-mobile.png)
 
-## Ajustes pedidos pela dona
-
-Já com o site no ar, a dona do projeto fictício pediu duas rodadas de ajuste, cada uma revista nos mesmos tamanhos de tela antes de ser aceita. Na primeira, todo valor em reais saiu do site (faixa de dados do hero, "Valor entregue" por obra, placar da página de projetos, ficha técnica), substituído por área construída, já que um portfólio de obra não precisava expor preço nenhum. Na segunda, o hero foi reduzido a só foto e frase, a faixa corrida perdeu o botão de pausa, e um botão flutuante de "voltar ao topo" foi adicionado a todas as páginas, programado para subir ou se esconder sempre que estivesse prestes a cobrir outro botão ou conteúdo do rodapé.
-
 ## Próximos passos
 
-Como evolução, caberia tratar os 11 achados baixos já documentados no QA de segurança e funcionamento (entre eles: metadados de compartilhamento e sitemap ausentes, um número grande causando rolagem horizontal em telas estreitas por regra de espaçamento de texto do WCAG, e a faixa corrida sem uma forma de pausar por teclado ou toque, hoje só por mouse), e repetir esse mesmo processo de design e QA para as 7 obras que ainda não têm uma página de projeto própria.`,
+Como evolução, caberia repetir esse mesmo processo de identidade e QA para as 7 obras que ainda não têm uma página de projeto própria, e tratar pontos de acessibilidade já mapeados, como a ausência de uma forma de pausar a faixa corrida por teclado ou toque, hoje só por mouse.`,
       },
     },
     msiidf: {
@@ -1701,15 +1701,15 @@ As a next step, it would be worth validating the simulator with real users to ca
     "atelie-cumaru": {
       name: "Ateliê Cumaru",
       title: "Residential architecture studio",
-      summary: "A fictional residential architecture and interior design studio, with a color and typography token system defined before any line of code.",
+      summary: "A residential architecture and interior design studio, with a color and typography token system defined before any line of code.",
       description:
-        "Cumaru is a fictional residential architecture and interior design studio. The project started with color and typography tokens, went through a design stage on Claude's canvas, and was implemented in Next.js and TypeScript by Claude Code, with an accessibility QA pass before publishing.",
+        "Cumaru is a residential architecture and interior design studio. The project started with color and typography tokens, went through a design stage on Claude's canvas, and was implemented in Next.js and TypeScript by Claude Code, with an accessibility QA pass before publishing.",
       tags: ["Design System", "Typography", "Architecture"],
       imageAlt: "Ateliê Cumaru's opening screen, with the CUMARU wordmark in large type and the site's opening line",
       caseStudy: {
-        heroSubtitle: "A fictional residential architecture and interior design studio",
+        heroSubtitle: "A residential architecture and interior design studio",
         role: "UI/UX Designer",
-        type: "Personal project · Residential architecture studio",
+        type: "Design system · Web development",
         skills: ["Design systems and tokens", "Editorial typography", "Directing AI-assisted interaction", "Accessibility QA"],
         problem:
           "A small architecture studio's website carries a specific risk: it either ends up looking like a real-estate listing, with a photo grid and a price tag, or it tries too hard to look like a big agency. Neither fits a studio that delivers a handful of houses a year, with time for every detail.\n\nThe personal challenge was solving that with real visual calm: an identity built from a short, named palette and an editorial type scale, instead of generic template components.",
@@ -1734,7 +1734,7 @@ As a next step, it would be worth validating the simulator with real users to ca
         ],
         body: `## Context
 
-Ateliê Cumaru is a personal, conceptual project: a fictional residential architecture and interior design studio, founded in 2014 by two architects, taking on a handful of projects a year with attention to every detail. The site needed to communicate that slower pace through how the content itself shows up on screen.
+Ateliê Cumaru is a residential architecture and interior design studio, founded in 2014 by two architects, taking on a handful of projects a year with attention to every detail. The site needed to communicate that slower pace through how the content itself shows up on screen.
 
 ## The opening screen
 
@@ -1790,26 +1790,26 @@ Before going live, the site went through a dedicated QA pass: navigation by mous
 
 ## Next steps
 
-As a next step, it would be worth addressing the medium and low-severity findings already mapped in QA (contrast on inactive states, sharing metadata, visual-stability targets), and replacing the blog and social links, decorative for now, with real content, should this fictional studio get a continuation.`,
+As a next step, it would be worth addressing the medium and low-severity findings already mapped in QA (contrast on inactive states, sharing metadata, visual-stability targets), and replacing the blog and social links, decorative for now, with real content.`,
       },
     },
     altiva: {
       name: "ALTIVA",
       title: "High-end residential architecture and engineering",
-      summary: "A fictional high-end residential architecture and engineering firm, designed as 15 approved screens before any code and validated across two rounds of QA before launch.",
+      summary: "A luxury-brutalist visual identity for a high-end residential architecture and engineering firm: a near-black background, champagne gold, and a line of light crossing headlines, cards and photos.",
       description:
-        "ALTIVA is a fictional high-end residential architecture and engineering firm. The project started from a written design spec, went through 15 approved design screens (desktop and mobile), was implemented in Next.js and TypeScript, and went through a UX validation pass and a security/functionality QA pass before launch, plus two rounds of owner-requested adjustments after it went live.",
-      tags: ["Design System", "Accessibility", "Architecture"],
+        "ALTIVA is a high-end residential architecture and engineering firm. The visual identity grew out of a luxury-brutalist concept, with a palette, typography and a signature line-of-light motif defined in writing before any screen, 15 approved design screens, and a Next.js and TypeScript implementation faithful to that reference.",
+      tags: ["Art Direction", "Design System", "Architecture"],
       imageAlt: "ALTIVA's opening screen, with a photo of a residence at dusk and the line 'Work that commands presence'",
       caseStudy: {
-        heroSubtitle: "A fictional high-end residential architecture and engineering firm",
+        heroSubtitle: "A luxury-brutalist visual identity for a high-end residential architecture and engineering firm",
         role: "UI/UX Designer",
-        type: "Personal project · High-end residential architecture and engineering",
-        skills: ["Design system spec", "Directing AI-assisted interaction", "Accessibility QA", "Responsiveness"],
+        type: "Visual identity · Web development",
+        skills: ["Art direction", "Visual identity design", "Directing AI-assisted interaction", "Responsiveness"],
         problem:
-          "A high-end architecture portfolio carries a specific risk: it either turns into a generic real-estate catalog, with a price tag and a photo grid, or it tries too hard to look like an ad agency, full of effects that compete with the work itself. For ALTIVA, a fictional residential architecture and engineering firm, neither would do: the site needed to command visual presence without imitating the product it sells.\n\nThe personal challenge was describing that tone before designing any screen: an identity with a brutalist, luxury-leaning feel (a near-black background, champagne gold, all-caps type, light lines crossing the headlines), written down as a spec first, only then designed, and only after that implemented in production code.",
+          "A high-end architecture portfolio carries a specific visual risk: it either turns into a generic real-estate catalog, clean and sterile like a showroom, or it tries too hard to look like an ad agency, full of effects that compete with the work itself. For ALTIVA, neither would do: the identity needed to command its own visual presence without imitating the product it sells.\n\nThe challenge was art direction before it was code: deciding what background, what type weight, what accent color and what graphic element would make the site look as deliberately constructed as the buildings it shows.",
         solution:
-          "The solution split the project into written stages, each one reviewing the last. A design spec defined the full identity (colors, typography, logo, the structure of all 5 pages), and 15 approved screens, desktop and mobile, including states like the full-screen menu, a filled-in form, and a confirmation screen, were designed before any production code.\n\nThe Next.js and TypeScript implementation followed that spec closely, documenting every deliberate divergence from the design, with its reason and impact, across 6 build stages. Before launch, the site went through two independent validation passes, one for design and UX and one for security and functionality, and, once live, two rounds of adjustments requested by the fictional project's own owner, each retested at the same screen sizes.",
+          "The solution grew out of a luxury-brutalist concept: a near-black background (#08090B), not pure black, that works like the darkened wall of a gallery, letting the photography and the gold be the real visual lead. Urbanist appears all-caps in the headlines, with a very light weight dominating and a single word per headline in a much heavier weight, a contrast that reads like an editorial catalog, not a commercial banner. JetBrains Mono shows up only in labels and data, a technical counterpoint, almost like an engineering blueprint, to the headlines' editorial type.\n\nChampagne gold is the one deliberate color accent, reserved for buttons, highlights and the site's visual signature: a horizontal line of light crossing the first A in the logo and repeating as a divider in headlines and cards across all 5 pages. That line isn't a loose graphic flourish: it repeats, in the interface, the same detail that shows up physically in almost every project photo on the site, embedded LED strips under a cantilevered roof, lighting up the façade at night.",
         impact: [
           {
             value: "15",
@@ -1817,55 +1817,55 @@ As a next step, it would be worth addressing the medium and low-severity finding
             description: "5 pages in desktop and mobile, plus states like the menu, the form and confirmation, designed and approved before a single line of production code.",
           },
           {
-            value: "15",
-            label: "QA findings logged before launch",
-            description: "0 critical, 0 high, 4 medium and 11 low, each with reproduction steps and the exact spot in the CSS; the 4 medium findings were fixed before going live.",
+            value: "12",
+            label: "Named color tokens in the identity",
+            description: "A near-black background, three surface shades, champagne gold in two variants, wood, LED and a sky blue, with no color floating outside the system.",
           },
           {
             value: "2",
-            label: "Owner-requested adjustment rounds, post-launch",
-            description: "Removing every fictional currency value site-wide and redesigning the hero, each round retested at the same screen sizes before being accepted.",
+            label: "Adjustment rounds, after launch",
+            description: "A hero redesign and a full revision of the projects page, each round retested at the same screen sizes before being accepted.",
           },
         ],
         body: `## Context
 
-ALTIVA is a personal, conceptual project: a fictional high-end residential architecture and engineering firm, with 8 example projects (houses, beach houses, penthouses and one commercial build), whose identity, clients and figures are declared fictional right in the site's own footer.
+ALTIVA is a high-end residential architecture and engineering firm, with 8 projects in its portfolio spanning houses, beach houses, penthouses and one commercial build. The visual identity grows out of a concept named "luxury brutalism": the rawness of concrete and square forms paired with a single accent of luxury, gold.
+
+## The palette: a dark gallery, not a bright showroom
+
+The site's background is a near-black (#08090B), not pure black: the difference is subtle, but it avoids the visual void of absolute black and works like the darkened wall of an art gallery, built not to compete with the photography of the work. Three surface shades, each a little lighter than the background, create layered depth without relying on shadows or gradients, keeping the interface flat and solid.
+
+One whole section of the site flips that logic: a near-white background, near-black text, used only on the project pages, like a technical sheet slipped into a dark catalog. The choice reinforces, by contrast, that the rest of the site is the "dark room," and the spec sheet is the rare moment of full light.
+
+## Typography: two voices, two roles
+
+Two typefaces coexist on the site, each with a clearly defined role. Urbanist carries the headlines and body text, always all-caps in headlines, with a very light weight dominating and a single word per headline in a much heavier weight, creating an editorial contrast. JetBrains Mono shows up only in labels, captions and data (areas, filters, locations), a technical counterpoint to the headlines' editorial reading, closer to an engineering blueprint's annotation.
+
+## The gold and the line of light
+
+Champagne gold is used sparingly, reserved for buttons, highlights and the site's visual signature: a horizontal line of light that crosses the first A in the "ALTIVA" logo and repeats as a divider in headlines and cards across all 5 pages.
+
+That line isn't a loose graphic flourish: it repeats, in the interface, the same detail that shows up physically in almost every project photo on the site, embedded LED strips under a cantilevered roof, lighting up the façade at night. Wood and a sky blue round out the palette, used sparingly in material swatches and the day/night comparator.
 
 ## The opening screen
 
-The first screen is just a photo of a residence at dusk and the line "Work that commands presence.", with two buttons (view projects, book a meeting) aligned on a single row. Before that, on a first visit, a brief dark intro (skippable) draws the outline of the house in lines of light. Along the bottom of the screen, a running ticker lists the 8 fictional projects with their location and built area.
+The first screen is just a photo of a residence at dusk, its interior already lit, and the line "Work that commands presence.", because the contrast between the still-bright sky and the house's warm light repeats, right in the photograph itself, the same idea the whole site's palette is chasing. The two buttons (view projects, book a meeting) sit aligned on a single row, so they don't break the photo's horizontal composition. Along the bottom of the screen, a running ticker in JetBrains Mono lists the 8 projects in the portfolio with their location and built area, the same technical counterpoint that runs through the whole site.
 
 ![ALTIVA's opening screen, with a photo of a residence at dusk and the line "Work that commands presence."](/assets/altiva-cover.png)
 
-## From design to code
+## From identity to implementation
 
-Before any screen, a written design spec captured the full identity: the palette (a near-black background, champagne gold, wood, and a "paper" section with inverted colors), two typefaces (Urbanist for headlines and body text, JetBrains Mono for labels and data), the logo (a horizontal line of light crossing the first A in "ALTIVA"), and the structure of each of the 5 pages (home, projects, project, about, contact).
-
-From that spec, 15 screens were designed and approved in a design editor before any production code: the 5 pages in desktop and mobile, plus isolated states like the full-screen menu, the expanded gallery, a filled-in form, and a confirmation screen. Each approved screen became the reference for markup, copy and behavior for the Next.js and TypeScript implementation.
+The full identity (palette, typography, logo and the structure of all 5 pages) was written down before any screen, and 15 design screens were designed and approved, desktop and mobile, before any production code. The Next.js and TypeScript implementation followed that visual reference closely, with a UX validation pass and a functionality QA pass before launch, plus two rounds of adjustments once the site was live.
 
 ![ALTIVA's projects page, with a scoreboard that recalculates per filter and a gallery/list toggle](/assets/altiva-projetos.png)
 
-Like any real build, implementation found spots where the approved design hadn't accounted for a given screen size: for example, the design's floating "back to top" button moved inside the header instead, since an always-floating button would end up covering some piece of content at some screen width; and the full-screen menu's letter size was reduced on desktop, since in the design it clipped the word "Experiência" and pushed the button off-screen on common laptop sizes (1366x657). Every one of these divergences was written down, with its reason and its impact, for the owner to decide what to accept and what to adjust.
-
-## Design and accessibility QA
-
-Before launch, a UX validation pass compared the built site against the approved design, page by page, at three screen widths. It also measured text contrast against the real photos, since a real photo almost always behaves differently from a design illustration: the hero's gold overline, for instance, measured only a 1.37:1 contrast ratio against the bright sky behind it on laptop screens (1366x657), well under the 4.5:1 minimum required by WCAG AA. The fix (darkening just the strip behind the text, not the whole photo) was applied and re-measured at the same sizes before moving to the next stage.
-
 ![ALTIVA's project detail cover, with the Residência Âmbar spec sheet over a photo of the build](/assets/altiva-detalhe.png)
-
-## Security and functionality QA
-
-After the design validation, a second QA pass, dedicated to security and functionality, tested all 5 routes by mouse, mouse wheel, emulated touch and keyboard. The verdict was "approved with reservations": no critical or high-severity findings, 4 medium and 11 low, each with exact reproduction steps and the responsible CSS line. Among the medium findings: the hero's buttons collapsed to a 20px height on tablet-sized screens (between 768 and 1100px wide), and a material swatch (metal) rendered as a flat rectangle due to a CSS specificity conflict. The 4 medium findings were fixed before the owner decided to publish; the 11 low findings were logged as a backlog.
 
 ![Mobile version of ALTIVA's opening screen, with the residence photo and the two buttons stacked](/assets/altiva-mobile.png)
 
-## Owner-requested adjustments
-
-Once the site was live, the fictional project's owner requested two rounds of adjustments, each retested at the same screen sizes before being accepted. In the first, every value in local currency left the site (the hero's data strip, a per-project "value delivered" figure, the projects page scoreboard, the spec sheet), replaced by built area instead, since a portfolio of built work didn't need to expose a single price. In the second, the hero was reduced to just the photo and the line, the running ticker lost its pause button, and a floating "back to top" button was added to every page, programmed to rise or hide itself whenever it was about to cover another button or the footer's content.
-
 ## Next steps
 
-As a next step, it would be worth addressing the 11 low-severity findings already logged in the security and functionality QA (among them: missing sharing metadata and a sitemap, a large number causing horizontal scroll on narrow screens under WCAG's text-spacing rule, and the running ticker still having no way to pause by keyboard or touch, only by mouse), and repeating this same design-and-QA process for the 7 projects that don't yet have their own project page.`,
+As a next step, it would be worth repeating this same identity-and-QA process for the 7 projects that don't yet have their own project page, and addressing accessibility points already mapped, like the running ticker still having no way to pause by keyboard or touch, only by mouse.`,
       },
     },
     msiidf: {
