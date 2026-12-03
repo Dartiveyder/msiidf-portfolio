@@ -69,7 +69,6 @@ export function ProjetosClient() {
               requestAccessLabel={project.requestAccessLabel ?? text.projetoDetalhe.requestAccess}
               requestAccessHref={project.requestAccessHref}
               requestAccessPassword={project.requestAccessPassword}
-              requestAccessDownload={project.requestAccessDownload}
               passwordGateTexts={text.projetoDetalhe.passwordGate}
             />
           </Reveal>

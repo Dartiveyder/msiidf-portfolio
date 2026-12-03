@@ -12,20 +12,19 @@ export type PasswordGateTexts = {
 };
 
 export type PasswordGateButtonProps = {
-  href: string;
-  password: string;
+  /** Identifies which protected file to request from /api/request-access; the password is checked server-side. */
+  slug: string;
   label: string;
   className: string;
   texts: PasswordGateTexts;
-  /** If true, opens `href` as a file download instead of a new tab. */
-  download?: boolean;
 };
 
-export function PasswordGateButton({ href, password, label, className, texts, download = false }: PasswordGateButtonProps) {
+export function PasswordGateButton({ slug, label, className, texts }: PasswordGateButtonProps) {
   const { title, description, passwordLabel, submitLabel, cancelLabel, wrongPasswordMessage } = texts;
   const [open, setOpen] = useState(false);
   const [value, setValue] = useState("");
   const [error, setError] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const dialogTitleId = useId();
 
@@ -46,24 +45,35 @@ export function PasswordGateButton({ href, password, label, className, texts, do
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [open]);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (value !== password) {
+    setSubmitting(true);
+
+    const response = await fetch("/api/request-access", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ slug, password: value }),
+    });
+
+    if (!response.ok) {
+      setSubmitting(false);
       setError(true);
       return;
     }
 
+    const blob = await response.blob();
+    const filename = response.headers.get("Content-Disposition")?.match(/filename="(.+)"/)?.[1] ?? "";
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+
+    setSubmitting(false);
     close();
-    if (download) {
-      const link = document.createElement("a");
-      link.href = href;
-      link.download = "";
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-    } else {
-      window.open(href, "_blank", "noopener,noreferrer");
-    }
   };
 
   return (
@@ -123,7 +133,8 @@ export function PasswordGateButton({ href, password, label, className, texts, do
                 </button>
                 <button
                   type="submit"
-                  className="rounded-lg bg-primary px-5 py-2 font-mono text-xs font-bold tracking-[0.04em] text-text-oninverted transition-colors hover:bg-primary-hover"
+                  disabled={submitting}
+                  className="rounded-lg bg-primary px-5 py-2 font-mono text-xs font-bold tracking-[0.04em] text-text-oninverted transition-colors hover:bg-primary-hover disabled:opacity-60"
                 >
                   {submitLabel}
                 </button>

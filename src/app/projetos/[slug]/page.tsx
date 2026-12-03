@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { getProject } from "@/content/site";
+import { getProject, getProjects } from "@/content/site";
 import { ProjetoDetalheClient } from "./ProjetoDetalheClient";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
 };
+
+export function generateStaticParams() {
+  return getProjects("pt").map((project) => ({ slug: project.slug }));
+}
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;

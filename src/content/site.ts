@@ -41,12 +41,10 @@ export type Project = {
   requestAccess?: boolean;
   /** Overrides the default "/contato" destination for the request-access button. */
   requestAccessHref?: string;
-  /** If set, the request-access button prompts for this password before opening requestAccessHref. */
-  requestAccessPassword?: string;
+  /** If true, the request-access button prompts for a password, checked server-side against the project's slug via /api/request-access. */
+  requestAccessPassword?: boolean;
   /** Overrides the default "Solicitar acesso" label for this project's request-access button. */
   requestAccessLabel?: string;
-  /** If true, entering the correct password downloads requestAccessHref instead of opening it in a new tab. */
-  requestAccessDownload?: boolean;
   /** Extra plain-download buttons on the detail page (no password gate), e.g. multiple source documents. */
   downloads?: { label: string; href: string }[];
   name: string;
@@ -75,9 +73,7 @@ const projectsMeta: ProjectMeta[] = [
     image: "/assets/flow-screenshot.png",
     tools: ["Figma", "Clarity", "Teams", "ChatGPT"],
     requestAccess: true,
-    requestAccessHref: "/assets/flow-project.pdf",
-    requestAccessPassword: "991232350",
-    requestAccessDownload: true,
+    requestAccessPassword: true,
   },
   {
     slug: "jobfy",
@@ -86,9 +82,7 @@ const projectsMeta: ProjectMeta[] = [
     image: "/assets/jobfy-screenshot.png",
     tools: ["Figma", "Clarity", "Teams", "ChatGPT"],
     requestAccess: true,
-    requestAccessHref: "/assets/jobfy-project.pdf",
-    requestAccessPassword: "991232350",
-    requestAccessDownload: true,
+    requestAccessPassword: true,
   },
   {
     slug: "delivery-de-roupas",
