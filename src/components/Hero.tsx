@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 
 export type HeroCta = {
@@ -66,12 +65,18 @@ export function Hero({
             className="mx-auto -mt-4 block h-auto w-full max-w-[900px] rounded-2xl"
           />
         ) : videoSrc && videoPoster ? (
-          <Image
+          // Plain <img> on purpose: this is the LCP element, and it must be served
+          // straight from the static file (CDN edge, no transform hop) rather than
+          // through /_next/image, whose on-demand resize/recompress adds real
+          // latency under throttled connections.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
             src={videoPoster}
             alt=""
             width={1920}
             height={1080}
-            priority
+            fetchPriority="high"
+            decoding="async"
             className="mx-auto -mt-4 block h-auto w-full max-w-[900px] rounded-2xl"
           />
         ) : null}
