@@ -1,0 +1,74 @@
+<svg viewBox="0 0 1200 560" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="560" fill="#08090B"/>
+
+  <!-- connecting line across the four main stages -->
+  <line x1="150" y1="120" x2="1050" y2="120" stroke="#2A2C31" stroke-width="1.5"/>
+
+  <!-- stage dots -->
+  <circle cx="150" cy="120" r="5" fill="#C9A86A"/>
+  <circle cx="450" cy="120" r="5" fill="#C9A86A"/>
+  <circle cx="750" cy="120" r="5" fill="#C9A86A"/>
+  <circle cx="1050" cy="120" r="5" fill="#C9A86A"/>
+
+  <!-- step numbers -->
+  <text x="150" y="95" fill="#C9A86A" font-size="13" font-family="Consolas, monospace" text-anchor="middle">01</text>
+  <text x="450" y="95" fill="#C9A86A" font-size="13" font-family="Consolas, monospace" text-anchor="middle">02</text>
+  <text x="750" y="95" fill="#C9A86A" font-size="13" font-family="Consolas, monospace" text-anchor="middle">03</text>
+  <text x="1050" y="95" fill="#C9A86A" font-size="13" font-family="Consolas, monospace" text-anchor="middle">04</text>
+
+  <!-- Stage 1: Início -->
+  <rect x="60" y="150" width="180" height="150" fill="none" stroke="#2A2C31" stroke-width="1.5"/>
+  <text x="150" y="180" fill="#F4F2EE" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="1">INÍCIO</text>
+  <text x="150" y="208" fill="#A6A5A0" font-size="12" text-anchor="middle">Hero + chamada</text>
+  <text x="150" y="228" fill="#A6A5A0" font-size="12" text-anchor="middle">Obras em destaque</text>
+  <text x="150" y="248" fill="#A6A5A0" font-size="12" text-anchor="middle">Cinco etapas, uma linha</text>
+  <text x="150" y="268" fill="#A6A5A0" font-size="12" text-anchor="middle">(o passo a passo)</text>
+
+  <!-- Stage 2: Projetos -->
+  <rect x="360" y="150" width="180" height="150" fill="none" stroke="#2A2C31" stroke-width="1.5"/>
+  <text x="450" y="180" fill="#F4F2EE" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="1">PROJETOS</text>
+  <text x="450" y="208" fill="#A6A5A0" font-size="12" text-anchor="middle">Placar recalculado</text>
+  <text x="450" y="228" fill="#A6A5A0" font-size="12" text-anchor="middle">Filtros por tipo</text>
+  <text x="450" y="248" fill="#A6A5A0" font-size="12" text-anchor="middle">Galeria ou lista</text>
+
+  <!-- Stage 3: Projeto (detalhe) -->
+  <rect x="660" y="150" width="180" height="150" fill="none" stroke="#2A2C31" stroke-width="1.5"/>
+  <text x="750" y="180" fill="#F4F2EE" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="1">PROJETO</text>
+  <text x="750" y="208" fill="#A6A5A0" font-size="12" text-anchor="middle">Ficha técnica</text>
+  <text x="750" y="228" fill="#A6A5A0" font-size="12" text-anchor="middle">Planta, materiais</text>
+  <text x="750" y="248" fill="#A6A5A0" font-size="12" text-anchor="middle">Investimento</text>
+  <text x="750" y="268" fill="#C9A86A" font-size="12" text-anchor="middle">↻ Próximo projeto</text>
+
+  <!-- Stage 4: Agendamento -->
+  <rect x="960" y="150" width="180" height="150" fill="#C9A86A" fill-opacity="0.08" stroke="#C9A86A" stroke-width="1.5"/>
+  <text x="1050" y="180" fill="#F4F2EE" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="1">AGENDAMENTO</text>
+  <text x="1050" y="208" fill="#A6A5A0" font-size="12" text-anchor="middle">Etapa 1 · Tipo de imóvel</text>
+  <text x="1050" y="228" fill="#A6A5A0" font-size="12" text-anchor="middle">Etapa 2 · Metragem e cidade</text>
+  <text x="1050" y="248" fill="#A6A5A0" font-size="12" text-anchor="middle">Etapa 3 · Nome e e-mail</text>
+  <text x="1050" y="268" fill="#A6A5A0" font-size="12" text-anchor="middle">Etapa 4 · Revisão</text>
+
+  <!-- arrows between stage boxes -->
+  <path d="M 240 225 L 352 225" stroke="#C9A86A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 540 225 L 652 225" stroke="#C9A86A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 840 225 L 952 225" stroke="#C9A86A" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- persistent "Agendar reunião" button, reachable from every screen -->
+  <line x1="150" y1="150" x2="150" y2="340" stroke="#2A2C31" stroke-width="1" stroke-dasharray="3,4"/>
+  <line x1="450" y1="150" x2="450" y2="340" stroke="#2A2C31" stroke-width="1" stroke-dasharray="3,4"/>
+  <line x1="750" y1="150" x2="750" y2="340" stroke="#2A2C31" stroke-width="1" stroke-dasharray="3,4"/>
+  <path d="M 150 340 L 150 380 L 1050 380 L 1050 300" fill="none" stroke="#2A2C31" stroke-width="1" stroke-dasharray="3,4"/>
+  <rect x="490" y="360" width="220" height="40" fill="none" stroke="#2A2C31" stroke-width="1"/>
+  <text x="600" y="385" fill="#A6A5A0" font-size="12" font-family="Consolas, monospace" text-anchor="middle" letter-spacing="0.5">BOTÃO "AGENDAR REUNIÃO" — NO MENU, SEMPRE VISÍVEL</text>
+
+  <!-- final confirmation -->
+  <path d="M 1050 300 L 1050 440" stroke="#C9A86A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="930" y="440" width="240" height="80" fill="none" stroke="#C9A86A" stroke-width="1.5"/>
+  <text x="1050" y="470" fill="#F4F2EE" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1">CONFIRMAÇÃO</text>
+  <text x="1050" y="492" fill="#A6A5A0" font-size="11" text-anchor="middle">Demonstração — nenhum dado é enviado</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#C9A86A"/>
+    </marker>
+  </defs>
+</svg>

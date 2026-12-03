@@ -823,19 +823,52 @@ O dourado champanhe é usado com parcimônia, reservado para botões, destaques 
 
 Essa linha não é um floreio gráfico solto: ela repete, na interface, o mesmo detalhe que aparece fisicamente em quase toda foto de obra usada no site, fitas de LED embutidas sob coberturas em balanço, acendendo a fachada à noite. Madeira e um azul de céu completam a paleta, usados pontualmente nas amostras de material e no comparador de dia e noite.
 
-## A tela inicial
+## A tela inicial: da fachada ao passo a passo
 
 A primeira tela é só uma foto de uma residência ao entardecer, com o interior já aceso, e a frase "Obras que impõem presença.", porque o contraste entre o céu ainda claro e a luz quente da casa repete, na própria fotografia, a ideia que a paleta do site inteiro persegue. Os dois botões (ver projetos, agendar reunião) ficam alinhados numa única linha, para não quebrar a composição horizontal da foto. No rodapé da tela, uma faixa corrida em JetBrains Mono lista as 8 obras do portfólio com local e área construída, o mesmo contraponto técnico que aparece em todo o site.
 
 ![Tela inicial da ALTIVA, com a foto de uma residência ao entardecer e a frase "Obras que impõem presença."](/assets/altiva-cover.png)
 
-## Da identidade à implementação
+Rolando a tela inicial, antes de qualquer formulário, o visitante passa pelo comparador Dia e Noite, pelo mosaico de obras em destaque e pela tabela de valor entregue, até chegar numa linha do tempo chamada "Cinco etapas, uma linha": Conversa, Estudo, Projeto executivo, Obra e Entrega. É o passo a passo do processo da ALTIVA, mostrado por inteiro antes da chamada final — a intenção é que quem chega ao botão "Agendar reunião" já saiba o que esperar das próximas semanas, não só do resultado fotografado no resto da tela.
 
-A identidade completa (paleta, tipografia, logotipo e a estrutura das 5 páginas) foi registrada por escrito antes de qualquer tela, e 15 telas de design foram desenhadas e aprovadas, entre computador e celular, antes de qualquer código de produção. A implementação em Next.js e TypeScript seguiu essa referência visual à risca, com uma rodada de validação de UX e outra de QA de funcionamento antes de publicar, e duas rodadas de ajuste já com o site no ar.
+![Seção "Cinco etapas, uma linha" na tela inicial da ALTIVA, com as cinco fases do processo numeradas numa linha do tempo](/assets/altiva-processo.png)
+
+## Dos projetos ao projeto: como navegar o portfólio
+
+A tela de projetos responde três perguntas antes de abrir qualquer obra: quantas existem, quanto já foi construído, e qual tipo de imóvel interessa a quem está vendo. Um placar no topo (obras, m², valor entregue, valor médio) recalcula a cada filtro aplicado — Residências, Casas de praia, Coberturas, Comercial — e uma alternância entre galeria e lista mostra a mesma informação em dois formatos, sem recarregar a tela.
 
 ![Página de projetos da ALTIVA, com placar recalculado por filtro e alternância entre galeria e lista](/assets/altiva-projetos.png)
 
+Abrir uma obra leva à tela de projeto, que concentra a ficha técnica — local, ano, área, suítes, vagas, prazo, valor — logo na capa, sobre a foto da fachada: a primeira pergunta de qualquer cliente numa reunião real. Abaixo da capa, 4 capítulos (terreno, conceito, materiais, entrega) e uma planta com abas por pavimento contam a obra em ordem, até chegar à composição do investimento em 6 etapas.
+
 ![Capa da página de projeto da ALTIVA, com a ficha técnica da Residência Âmbar sobre a foto da obra](/assets/altiva-detalhe.png)
+
+Trocar de projeto não exige voltar para a lista: o fim de cada página de projeto já mostra a próxima obra do portfólio, com foto, nome e um botão "Ver projeto" — navegação sequencial, pensada para quem está comparando obras uma a uma sem perder o fio, com o botão "Agendar reunião" sempre visível no menu, mesmo no meio dessa navegação.
+
+![Rodapé da página de projeto da ALTIVA, mostrando o card "Próximo projeto · 02 Casa Horizonte" usado para trocar de obra sem voltar à lista](/assets/altiva-proximo-projeto.png)
+
+## Pedir uma reunião: o que aparece e o que é necessário
+
+O botão "Agendar reunião" fica fixo no menu em qualquer tela do site e leva direto ao formulário, sem scroll. O formulário se divide em 4 etapas curtas, com uma barra de progresso no topo deixando claro quanto falta:
+
+1. Tipo de imóvel — residência, casa de praia, cobertura ou comercial;
+2. Metragem e cidade;
+3. Nome e e-mail;
+4. Revisão, para conferir os dados antes de confirmar.
+
+Cada etapa pede só a informação mínima para aquele passo, sem repetir pergunta nem adiantar dado que só importa depois. Ao confirmar, uma tela avisa que é uma demonstração e nenhum dado é enviado de fato — texto necessário porque o site inteiro, empresa, clientes e obras, é um exercício de portfólio, não uma empresa real.
+
+![Etapa 1 de 4 do formulário "Agendar reunião" da ALTIVA, pedindo o tipo de imóvel](/assets/altiva-agendamento.png)
+
+## Como as telas se conectam
+
+O diagrama abaixo resume esse caminho: da tela inicial, já com o resumo do processo, até a confirmação do agendamento, passando pela lista de projetos e pelo detalhe de cada obra — com o botão "Agendar reunião" alcançável a qualquer momento, em qualquer uma dessas telas, sem depender de já ter visto um projeto específico.
+
+![Diagrama do fluxo de telas da ALTIVA: Início, Projetos, Projeto e Agendamento, com o botão "Agendar reunião" acessível a partir de qualquer uma delas, terminando na tela de confirmação](/assets/altiva-fluxo.svg)
+
+## Da identidade à implementação
+
+A identidade completa (paleta, tipografia, logotipo e a estrutura das 5 páginas) foi registrada por escrito antes de qualquer tela, e 15 telas de design foram desenhadas e aprovadas, entre computador e celular, antes de qualquer código de produção. A implementação em Next.js e TypeScript seguiu essa referência visual à risca, com uma rodada de validação de UX e outra de QA de funcionamento antes de publicar, e duas rodadas de ajuste já com o site no ar.
 
 ![Versão mobile da tela inicial da ALTIVA, com a foto da residência e os dois botões empilhados](/assets/altiva-mobile.png)
 
@@ -1841,19 +1874,52 @@ Champagne gold is used sparingly, reserved for buttons, highlights and the site'
 
 That line isn't a loose graphic flourish: it repeats, in the interface, the same detail that shows up physically in almost every project photo on the site, embedded LED strips under a cantilevered roof, lighting up the façade at night. Wood and a sky blue round out the palette, used sparingly in material swatches and the day/night comparator.
 
-## The opening screen
+## The opening screen: from the façade to the step-by-step
 
 The first screen is just a photo of a residence at dusk, its interior already lit, and the line "Work that commands presence.", because the contrast between the still-bright sky and the house's warm light repeats, right in the photograph itself, the same idea the whole site's palette is chasing. The two buttons (view projects, book a meeting) sit aligned on a single row, so they don't break the photo's horizontal composition. Along the bottom of the screen, a running ticker in JetBrains Mono lists the 8 projects in the portfolio with their location and built area, the same technical counterpoint that runs through the whole site.
 
 ![ALTIVA's opening screen, with a photo of a residence at dusk and the line "Work that commands presence."](/assets/altiva-cover.png)
 
-## From identity to implementation
+Scrolling down the opening screen, before any form, the visitor passes the Day/Night comparator, the mosaic of featured projects and the delivered-value table, arriving at a timeline called "Five steps, one line": Conversation, Study, Executive design, Construction, and Delivery. It's ALTIVA's whole process laid out before the final call to action — the intent is that by the time someone reaches the "Book a meeting" button, they already know what to expect from the coming weeks, not just the photographed result shown through the rest of the screen.
 
-The full identity (palette, typography, logo and the structure of all 5 pages) was written down before any screen, and 15 design screens were designed and approved, desktop and mobile, before any production code. The Next.js and TypeScript implementation followed that visual reference closely, with a UX validation pass and a functionality QA pass before launch, plus two rounds of adjustments once the site was live.
+![The "Five steps, one line" section on ALTIVA's opening screen, with the five phases of the process numbered along a timeline](/assets/altiva-processo.png)
+
+## From projects to a project: navigating the portfolio
+
+The projects screen answers three questions before any project is opened: how many are there, how much has already been built, and which property type the visitor cares about. A scoreboard at the top (projects, m², value delivered, average value) recalculates with every filter — Residences, Beach houses, Penthouses, Commercial — and a gallery/list toggle shows the same information in two formats, without reloading the screen.
 
 ![ALTIVA's projects page, with a scoreboard that recalculates per filter and a gallery/list toggle](/assets/altiva-projetos.png)
 
+Opening a project leads to the project screen, which puts the spec sheet — location, year, area, suites, parking, timeline, value — right on the cover, over the façade photo: the first question any real client would ask in a meeting. Below the cover, 4 chapters (site, concept, materials, delivery) and a floor plan with tabs per level walk through the project in order, ending with the investment broken into 6 stages.
+
 ![ALTIVA's project detail cover, with the Residência Âmbar spec sheet over a photo of the build](/assets/altiva-detalhe.png)
+
+Switching projects doesn't require going back to the list: the bottom of every project page already shows the next project in the portfolio, with a photo, a name and a "View project" button — sequential navigation, built for someone comparing projects one by one without losing their place, with the "Book a meeting" button still visible in the menu throughout that navigation.
+
+![Footer of an ALTIVA project page, showing the "Next project · 02 Casa Horizonte" card used to switch projects without returning to the list](/assets/altiva-proximo-projeto.png)
+
+## Booking a meeting: what shows up and what it takes
+
+The "Book a meeting" button stays fixed in the menu on every screen of the site and leads straight to the form, no scrolling required. The form splits into 4 short steps, with a progress bar at the top showing exactly how much is left:
+
+1. Property type — residence, beach house, penthouse or commercial;
+2. Size and city;
+3. Name and email;
+4. Review, to confirm the details before submitting.
+
+Each step asks only for the information that step needs, without repeating a question or asking for data that only matters later. On confirmation, a screen states this is a demonstration and no data is actually sent — necessary copy, since the whole site, the company, its clients and its projects, is a portfolio exercise, not a real firm.
+
+![Step 1 of 4 in ALTIVA's "Book a meeting" form, asking for the property type](/assets/altiva-agendamento.png)
+
+## How the screens connect
+
+The diagram below summarizes that path: from the opening screen, already carrying a summary of the process, to the booking confirmation, passing through the projects list and each project's detail screen — with the "Book a meeting" button reachable at any point, from any of these screens, without needing to have already opened a specific project.
+
+![Diagram of ALTIVA's screen flow: Home, Projects, Project and Booking, with the "Book a meeting" button reachable from any of them, ending at the confirmation screen](/assets/altiva-fluxo.svg)
+
+## From identity to implementation
+
+The full identity (palette, typography, logo and the structure of all 5 pages) was written down before any screen, and 15 design screens were designed and approved, desktop and mobile, before any production code. The Next.js and TypeScript implementation followed that visual reference closely, with a UX validation pass and a functionality QA pass before launch, plus two rounds of adjustments once the site was live.
 
 ![Mobile version of ALTIVA's opening screen, with the residence photo and the two buttons stacked](/assets/altiva-mobile.png)
 
