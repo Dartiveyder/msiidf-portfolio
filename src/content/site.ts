@@ -785,7 +785,7 @@ Como evolução, caberia tratar os pontos médios e baixos já mapeados no QA (c
         problem:
           "Um portfólio de arquitetura de alto padrão corre um risco visual específico: ou vira um catálogo genérico de imóveis, claro e asséptico como uma vitrine, ou tenta parecer uma agência de publicidade, cheia de efeitos que competem com as próprias obras. Para a ALTIVA, nenhum dos dois serviria: a identidade precisava impor presença visual própria sem imitar o produto que vende.\n\nO desafio era de direção de arte antes de ser de código: decidir que fundo, que peso de tipografia, que cor de destaque e que elemento gráfico fariam o site parecer tão arquitetado quanto as obras que ele mostra.",
         solution:
-          "A solução nasceu de um conceito de brutalismo de luxo: um fundo quase preto (#08090B), não um preto puro, que funciona como a parede escurecida de uma galeria, deixando a fotografia e o dourado serem o real protagonista visual. A tipografia Urbanist aparece em caixa alta nos títulos, com um peso muito leve predominando e uma única palavra de cada título num peso bem mais pesado, um contraste de leitura editorial, não de banner comercial. JetBrains Mono entra só em rótulos e dados, como contraponto técnico, quase de prancha de engenharia, à tipografia editorial dos títulos.\n\nO dourado champanhe é o único acento de cor usado com intenção, reservado para botões, destaques e para a assinatura visual do site: uma linha de luz horizontal que atravessa o primeiro A do logotipo e se repete como divisória em títulos e cartões ao longo das 5 páginas. Essa linha não é um floreio solto: ela repete, na interface, o mesmo detalhe que aparece fisicamente em quase toda foto de obra usada no site, fitas de LED embutidas sob coberturas em balanço, acendendo a fachada à noite.",
+          "A solução nasceu de um conceito de brutalismo de luxo: um fundo quase preto (#08090B), não um preto puro, que funciona como a parede escurecida de uma galeria, deixando a fotografia e o dourado serem o real protagonista visual. A tipografia Urbanist aparece em caixa alta nos títulos, num único peso regular e com entrelinha mais aberta, uma leitura editorial, não de banner comercial. JetBrains Mono entra só em rótulos e dados, como contraponto técnico, quase de prancha de engenharia, à tipografia editorial dos títulos.\n\nO dourado champanhe é o único acento de cor usado com intenção, reservado para botões, destaques e para a assinatura visual do site: uma linha de luz horizontal que atravessa o primeiro A do logotipo e se repete como divisória em títulos e cartões ao longo das 5 páginas. Essa linha não é um floreio solto: ela repete, na interface, o mesmo detalhe que aparece fisicamente em quase toda foto de obra usada no site, fitas de LED embutidas sob coberturas em balanço, acendendo a fachada à noite.",
         impact: [
           {
             value: "15",
@@ -811,11 +811,11 @@ ALTIVA é um escritório de arquitetura e engenharia residencial de alto padrão
 
 O fundo do site é um quase-preto (#08090B), não um preto puro: a diferença é sutil, mas evita o vazio visual de um preto absoluto e funciona como a parede escurecida de uma galeria de arte, pensada para não competir com a fotografia das obras. Três tons de superfície, cada um um pouco mais claro que o fundo, criam profundidade de camada sem recorrer a sombras ou gradientes, mantendo a interface plana e sólida.
 
-Uma seção inteira do site inverte essa lógica: fundo quase branco, texto quase preto, usada só nas páginas de obras, como se fosse uma prancha técnica inserida num catálogo escuro. A escolha reforça, por contraste, que o resto do site é a "sala escura", e a prancha é o raro momento de luz plena.
+Uma seção inteira do site inverte essa lógica: fundo quase branco, texto quase preto, usada só na tela inicial, na tabela de área construída, como se fosse uma prancha técnica inserida num catálogo escuro. A escolha reforça, por contraste, que o resto do site é a "sala escura", e a prancha é o raro momento de luz plena.
 
 ## Tipografia: duas vozes, dois papéis
 
-Duas famílias convivem no site, cada uma com um papel bem definido. Urbanist assume os títulos e o texto corrido, sempre em caixa alta nos títulos, com um peso muito leve predominando e uma única palavra de cada título num peso bem mais pesado, criando um contraste editorial. JetBrains Mono entra só em rótulos, legendas e dados (áreas, filtros, locais), como contraponto técnico à leitura editorial dos títulos, parecido com a anotação de uma prancha de engenharia.
+Duas famílias convivem no site, cada uma com um papel bem definido. Urbanist assume os títulos e o texto corrido, sempre em caixa alta nos títulos, num único peso regular e com entrelinha mais aberta, que dá respiro editorial a cada linha. JetBrains Mono entra só em rótulos, legendas e dados (áreas, filtros, locais), como contraponto técnico à leitura editorial dos títulos, parecido com a anotação de uma prancha de engenharia.
 
 ## O dourado e a linha de luz
 
@@ -829,21 +829,21 @@ A primeira tela é só uma foto de uma residência ao entardecer, com o interior
 
 ![Tela inicial da ALTIVA, com a foto de uma residência ao entardecer e a frase "Obras que impõem presença."](/assets/altiva-cover.png)
 
-Rolando a tela inicial, antes de qualquer formulário, o visitante passa pelo comparador Dia e Noite, pelo mosaico de obras em destaque e pela tabela de valor entregue, até chegar numa linha do tempo chamada "Cinco etapas, uma linha": Conversa, Estudo, Projeto executivo, Obra e Entrega. É o passo a passo do processo da ALTIVA, mostrado por inteiro antes da chamada final — a intenção é que quem chega ao botão "Agendar reunião" já saiba o que esperar das próximas semanas, não só do resultado fotografado no resto da tela.
+Rolando a tela inicial, antes de qualquer formulário, o visitante passa pelo comparador Dia e Noite, pelo carrossel de obras em destaque, em cartões com setas, e pela tabela de área construída em m², até chegar numa linha do tempo chamada "Cinco etapas, uma linha": Conversa, Estudo, Projeto executivo, Obra e Entrega. É o passo a passo do processo da ALTIVA, mostrado por inteiro antes da chamada final; a intenção é que quem chega ao botão "Agendar reunião" já saiba o que esperar das próximas semanas, não só do resultado fotografado no resto da tela.
 
 ![Seção "Cinco etapas, uma linha" na tela inicial da ALTIVA, com as cinco fases do processo numeradas numa linha do tempo](/assets/altiva-processo.png)
 
 ## Dos projetos ao projeto: como navegar o portfólio
 
-A tela de projetos responde três perguntas antes de abrir qualquer obra: quantas existem, quanto já foi construído, e qual tipo de imóvel interessa a quem está vendo. Um placar no topo (obras, m², valor entregue, valor médio) recalcula a cada filtro aplicado — Residências, Casas de praia, Coberturas, Comercial — e uma alternância entre galeria e lista mostra a mesma informação em dois formatos, sem recarregar a tela.
+A tela de projetos responde três perguntas antes de abrir qualquer obra: quantas existem, quanto já foi construído, e qual tipo de imóvel interessa a quem está vendo. Um placar no topo (obras, área total, área média) recalcula a cada filtro aplicado (Residências, Casas de praia, Coberturas, Comercial), e uma alternância entre galeria e lista mostra a mesma informação em dois formatos, sem recarregar a tela.
 
 ![Página de projetos da ALTIVA, com placar recalculado por filtro e alternância entre galeria e lista](/assets/altiva-projetos.png)
 
-Abrir uma obra leva à tela de projeto, que concentra a ficha técnica — local, ano, área, suítes, vagas, prazo, valor — logo na capa, sobre a foto da fachada: a primeira pergunta de qualquer cliente numa reunião real. Abaixo da capa, 4 capítulos (terreno, conceito, materiais, entrega) e uma planta com abas por pavimento contam a obra em ordem, até chegar à composição do investimento em 6 etapas.
+Abrir uma obra leva à tela de projeto, que concentra a ficha técnica (local, ano, área, suítes, vagas, prazo) logo na capa, sobre a foto da fachada: as primeiras perguntas de qualquer cliente numa reunião real. Abaixo da capa, 4 capítulos (terreno, conceito, materiais, entrega) e uma planta com abas por pavimento contam a obra em ordem, seguidos das amostras de materiais, do comparador de dia e noite e de uma galeria de fotos.
 
 ![Capa da página de projeto da ALTIVA, com a ficha técnica da Residência Âmbar sobre a foto da obra](/assets/altiva-detalhe.png)
 
-Trocar de projeto não exige voltar para a lista: o fim de cada página de projeto já mostra a próxima obra do portfólio, com foto, nome e um botão "Ver projeto" — navegação sequencial, pensada para quem está comparando obras uma a uma sem perder o fio, com o botão "Agendar reunião" sempre visível no menu, mesmo no meio dessa navegação.
+Trocar de projeto não exige voltar para a lista: o fim da página de projeto já mostra a próxima obra do portfólio, com foto, nome e um botão "Ver projeto", navegação sequencial, pensada para quem está comparando obras uma a uma sem perder o fio, com o botão "Agendar reunião" sempre visível no menu, mesmo no meio dessa navegação. Nesta demonstração, só a Residência Âmbar tem página própria, então o botão ainda leva a ela.
 
 ![Rodapé da página de projeto da ALTIVA, mostrando o card "Próximo projeto · 02 Casa Horizonte" usado para trocar de obra sem voltar à lista](/assets/altiva-proximo-projeto.png)
 
@@ -851,18 +851,18 @@ Trocar de projeto não exige voltar para a lista: o fim de cada página de proje
 
 O botão "Agendar reunião" fica fixo no menu em qualquer tela do site e leva direto ao formulário, sem scroll. O formulário se divide em 4 etapas curtas, com uma barra de progresso no topo deixando claro quanto falta:
 
-1. Tipo de imóvel — residência, casa de praia, cobertura ou comercial;
+1. Tipo de imóvel: residência, casa de praia, cobertura ou comercial;
 2. Metragem e cidade;
 3. Nome e e-mail;
 4. Revisão, para conferir os dados antes de confirmar.
 
-Cada etapa pede só a informação mínima para aquele passo, sem repetir pergunta nem adiantar dado que só importa depois. Ao confirmar, uma tela avisa que é uma demonstração e nenhum dado é enviado de fato — texto necessário porque o site inteiro, empresa, clientes e obras, é um exercício de portfólio, não uma empresa real.
+Cada etapa pede só a informação mínima para aquele passo, sem repetir pergunta nem adiantar dado que só importa depois. Ao confirmar, uma tela avisa que é uma demonstração e nenhum dado é enviado de fato, texto necessário porque o site inteiro, empresa, clientes e obras, é um exercício de portfólio, não uma empresa real.
 
 ![Etapa 1 de 4 do formulário "Agendar reunião" da ALTIVA, pedindo o tipo de imóvel](/assets/altiva-agendamento.png)
 
 ## Como as telas se conectam
 
-O diagrama abaixo resume esse caminho: da tela inicial, já com o resumo do processo, até a confirmação do agendamento, passando pela lista de projetos e pelo detalhe de cada obra — com o botão "Agendar reunião" alcançável a qualquer momento, em qualquer uma dessas telas, sem depender de já ter visto um projeto específico.
+O diagrama abaixo resume esse caminho: da tela inicial, já com o resumo do processo, até a confirmação do agendamento, passando pela lista de projetos e pelo detalhe de cada obra, com o botão "Agendar reunião" alcançável a qualquer momento, em qualquer uma dessas telas, sem depender de já ter visto um projeto específico.
 
 ![Diagrama do fluxo de telas da ALTIVA: Início, Projetos, Projeto e Agendamento, com o botão "Agendar reunião" acessível a partir de qualquer uma delas, terminando na tela de confirmação](/assets/altiva-fluxo.svg)
 
@@ -870,11 +870,11 @@ O diagrama abaixo resume esse caminho: da tela inicial, já com o resumo do proc
 
 A identidade completa (paleta, tipografia, logotipo e a estrutura das 5 páginas) foi registrada por escrito antes de qualquer tela, e 15 telas de design foram desenhadas e aprovadas, entre computador e celular, antes de qualquer código de produção. A implementação em Next.js e TypeScript seguiu essa referência visual à risca, com uma rodada de validação de UX e outra de QA de funcionamento antes de publicar, e duas rodadas de ajuste já com o site no ar.
 
-![Versão mobile da tela inicial da ALTIVA, com a foto da residência e os dois botões empilhados](/assets/altiva-mobile.png)
+![Versão mobile da tela inicial da ALTIVA, com a foto da residência e os dois botões lado a lado](/assets/altiva-mobile.png)
 
 ## Próximos passos
 
-Como evolução, caberia repetir esse mesmo processo de identidade e QA para as 7 obras que ainda não têm uma página de projeto própria, e tratar pontos de acessibilidade já mapeados, como a ausência de uma forma de pausar a faixa corrida por teclado ou toque, hoje só por mouse.`,
+Como evolução, caberia repetir esse mesmo processo de identidade e QA para as 7 obras que ainda não têm uma página de projeto própria, e tratar pontos de acessibilidade já mapeados, como a ausência de uma forma de pausar a faixa corrida na própria tela, que hoje só fica parada com a opção "reduzir movimento" ativada.`,
       },
     },
     msiidf: {
@@ -1001,7 +1001,7 @@ Também seria importante revisar a acessibilidade da interface, documentar o sis
         problem:
           "Jogos mobile de e-sports competem por atenção em poucos segundos: a landing page precisa comunicar a proposta do jogo, gerar desejo de download e apresentar o elenco de personagens sem sobrecarregar quem está apenas descobrindo o produto.\n\nO desafio era estruturar uma experiência que funcionasse tanto para o público competitivo, interessado em classes e estilos de jogo, quanto para um público mais casual, atraído pela estética e pelo apelo visual do jogo.",
         solution:
-          "A solução foi organizar a página em blocos de intenção clara: um hero com CTA de download em destaque, uma seção de seleção de personagens (soldiers) com nome, classe e uma frase de identidade para cada um, e blocos de apoio com os diferenciais do jogo.\n\nA grade de personagens foi desenhada para funcionar como um catálogo rápido de reconhecer — cada card combina retrato, categoria (Sniper, Assassin, Tank, Support) e uma descrição curta, permitindo explorar o elenco sem sair da página.",
+          "A solução foi organizar a página em blocos de intenção clara: um hero com CTA de download em destaque, uma seção de seleção de personagens (soldiers) com nome, classe e uma frase de identidade para cada um, e blocos de apoio com os diferenciais do jogo.\n\nA grade de personagens foi desenhada para funcionar como um catálogo rápido de reconhecer: cada card combina retrato, categoria (Sniper, Assassin, Tank, Support) e uma descrição curta, permitindo explorar o elenco sem sair da página.",
         impact: [
           {
             value: "01",
@@ -1032,7 +1032,7 @@ A referência de tom era a comunicação de jogos competitivos: mensagens direta
 
 A página foi dividida em blocos com uma única intenção cada um. O hero apresenta a proposta do jogo e o CTA principal de download. Em seguida, uma seção explica o contexto narrativo do jogo, e outra apresenta a seleção de personagens.
 
-Cada bloco de apoio reforça um diferencial diferente — plataformas disponíveis, comunidade e chamadas repetidas para download — mantendo o caminho de conversão sempre acessível, sem depender de o usuário rolar até o fim da página.
+Cada bloco de apoio reforça um diferencial diferente (plataformas disponíveis, comunidade e chamadas repetidas para download), mantendo o caminho de conversão sempre acessível, sem depender de o usuário rolar até o fim da página.
 
 ![Interface do projeto FighterX com hero de destaque e grade de seleção de personagens.](/assets/fighterx-screenshot.png)
 
@@ -1058,7 +1058,7 @@ Também valeria a pena documentar o sistema visual e transformar o protótipo co
       },
     },
     "universal-streaming": {
-      name: "Universal — Streaming Musical",
+      name: "Universal: Streaming Musical",
       title: "Usabilidade e Conversão",
       summary: "Design mobile-first com recomendações inteligentes e planos flexíveis para todos os perfis.",
       description:
@@ -1105,7 +1105,7 @@ O ponto de partida foi pensar mobile-first, já que a maior parte do consumo de 
 
 A página foi organizada em blocos curtos, pensados primeiro para a tela do celular. O hero apresenta a proposta de valor com uma prévia do player de música, seguido por uma seção com as principais funcionalidades do app organizadas em cards.
 
-Essa ordem — proposta de valor, depois funcionalidades, depois planos — dá contexto ao usuário antes de pedir uma decisão de assinatura, em vez de apresentar preços logo de início.
+Essa ordem (proposta de valor, depois funcionalidades, depois planos) dá contexto ao usuário antes de pedir uma decisão de assinatura, em vez de apresentar preços logo de início.
 
 ![Interface do projeto Universal com hero de destaque, funcionalidades e comparação de planos.](/assets/universal-screenshot.png)
 
@@ -1836,7 +1836,7 @@ As a next step, it would be worth addressing the medium and low-severity finding
         problem:
           "A high-end architecture portfolio carries a specific visual risk: it either turns into a generic real-estate catalog, clean and sterile like a showroom, or it tries too hard to look like an ad agency, full of effects that compete with the work itself. For ALTIVA, neither would do: the identity needed to command its own visual presence without imitating the product it sells.\n\nThe challenge was art direction before it was code: deciding what background, what type weight, what accent color and what graphic element would make the site look as deliberately constructed as the buildings it shows.",
         solution:
-          "The solution grew out of a luxury-brutalist concept: a near-black background (#08090B), not pure black, that works like the darkened wall of a gallery, letting the photography and the gold be the real visual lead. Urbanist appears all-caps in the headlines, with a very light weight dominating and a single word per headline in a much heavier weight, a contrast that reads like an editorial catalog, not a commercial banner. JetBrains Mono shows up only in labels and data, a technical counterpoint, almost like an engineering blueprint, to the headlines' editorial type.\n\nChampagne gold is the one deliberate color accent, reserved for buttons, highlights and the site's visual signature: a horizontal line of light crossing the first A in the logo and repeating as a divider in headlines and cards across all 5 pages. That line isn't a loose graphic flourish: it repeats, in the interface, the same detail that shows up physically in almost every project photo on the site, embedded LED strips under a cantilevered roof, lighting up the façade at night.",
+          "The solution grew out of a luxury-brutalist concept: a near-black background (#08090B), not pure black, that works like the darkened wall of a gallery, letting the photography and the gold be the real visual lead. Urbanist appears all-caps in the headlines, in a single regular weight with more open line spacing, which reads like an editorial catalog, not a commercial banner. JetBrains Mono shows up only in labels and data, a technical counterpoint, almost like an engineering blueprint, to the headlines' editorial type.\n\nChampagne gold is the one deliberate color accent, reserved for buttons, highlights and the site's visual signature: a horizontal line of light crossing the first A in the logo and repeating as a divider in headlines and cards across all 5 pages. That line isn't a loose graphic flourish: it repeats, in the interface, the same detail that shows up physically in almost every project photo on the site, embedded LED strips under a cantilevered roof, lighting up the façade at night.",
         impact: [
           {
             value: "15",
@@ -1862,11 +1862,11 @@ ALTIVA is a high-end residential architecture and engineering firm, with 8 proje
 
 The site's background is a near-black (#08090B), not pure black: the difference is subtle, but it avoids the visual void of absolute black and works like the darkened wall of an art gallery, built not to compete with the photography of the work. Three surface shades, each a little lighter than the background, create layered depth without relying on shadows or gradients, keeping the interface flat and solid.
 
-One whole section of the site flips that logic: a near-white background, near-black text, used only on the project pages, like a technical sheet slipped into a dark catalog. The choice reinforces, by contrast, that the rest of the site is the "dark room," and the spec sheet is the rare moment of full light.
+One whole section of the site flips that logic: a near-white background, near-black text, used only on the opening screen, in the built area table, like a technical sheet slipped into a dark catalog. The choice reinforces, by contrast, that the rest of the site is the "dark room," and the spec sheet is the rare moment of full light.
 
 ## Typography: two voices, two roles
 
-Two typefaces coexist on the site, each with a clearly defined role. Urbanist carries the headlines and body text, always all-caps in headlines, with a very light weight dominating and a single word per headline in a much heavier weight, creating an editorial contrast. JetBrains Mono shows up only in labels, captions and data (areas, filters, locations), a technical counterpoint to the headlines' editorial reading, closer to an engineering blueprint's annotation.
+Two typefaces coexist on the site, each with a clearly defined role. Urbanist carries the headlines and body text, always all-caps in headlines, in a single regular weight with more open line spacing, which gives each line editorial breathing room. JetBrains Mono shows up only in labels, captions and data (areas, filters, locations), a technical counterpoint to the headlines' editorial reading, closer to an engineering blueprint's annotation.
 
 ## The gold and the line of light
 
@@ -1880,21 +1880,21 @@ The first screen is just a photo of a residence at dusk, its interior already li
 
 ![ALTIVA's opening screen, with a photo of a residence at dusk and the line "Work that commands presence."](/assets/altiva-cover.png)
 
-Scrolling down the opening screen, before any form, the visitor passes the Day/Night comparator, the mosaic of featured projects and the delivered-value table, arriving at a timeline called "Five steps, one line": Conversation, Study, Executive design, Construction, and Delivery. It's ALTIVA's whole process laid out before the final call to action — the intent is that by the time someone reaches the "Book a meeting" button, they already know what to expect from the coming weeks, not just the photographed result shown through the rest of the screen.
+Scrolling down the opening screen, before any form, the visitor passes the Day/Night comparator, the carousel of featured projects, in cards with arrows, and the built area table in m², arriving at a timeline called "Five steps, one line": Conversation, Study, Executive design, Construction, and Delivery. It's ALTIVA's whole process laid out before the final call to action; the intent is that by the time someone reaches the "Book a meeting" button, they already know what to expect from the coming weeks, not just the photographed result shown through the rest of the screen.
 
 ![The "Five steps, one line" section on ALTIVA's opening screen, with the five phases of the process numbered along a timeline](/assets/altiva-processo.png)
 
 ## From projects to a project: navigating the portfolio
 
-The projects screen answers three questions before any project is opened: how many are there, how much has already been built, and which property type the visitor cares about. A scoreboard at the top (projects, m², value delivered, average value) recalculates with every filter — Residences, Beach houses, Penthouses, Commercial — and a gallery/list toggle shows the same information in two formats, without reloading the screen.
+The projects screen answers three questions before any project is opened: how many are there, how much has already been built, and which property type the visitor cares about. A scoreboard at the top (projects, total area, average area) recalculates with every filter (Residences, Beach houses, Penthouses, Commercial), and a gallery/list toggle shows the same information in two formats, without reloading the screen.
 
 ![ALTIVA's projects page, with a scoreboard that recalculates per filter and a gallery/list toggle](/assets/altiva-projetos.png)
 
-Opening a project leads to the project screen, which puts the spec sheet — location, year, area, suites, parking, timeline, value — right on the cover, over the façade photo: the first question any real client would ask in a meeting. Below the cover, 4 chapters (site, concept, materials, delivery) and a floor plan with tabs per level walk through the project in order, ending with the investment broken into 6 stages.
+Opening a project leads to the project screen, which puts the spec sheet (location, year, area, suites, parking, timeline) right on the cover, over the façade photo: the first questions any real client would ask in a meeting. Below the cover, 4 chapters (site, concept, materials, delivery) and a floor plan with tabs per level walk through the project in order, followed by material samples, the day/night comparator and a photo gallery.
 
 ![ALTIVA's project detail cover, with the Residência Âmbar spec sheet over a photo of the build](/assets/altiva-detalhe.png)
 
-Switching projects doesn't require going back to the list: the bottom of every project page already shows the next project in the portfolio, with a photo, a name and a "View project" button — sequential navigation, built for someone comparing projects one by one without losing their place, with the "Book a meeting" button still visible in the menu throughout that navigation.
+Switching projects doesn't require going back to the list: the bottom of the project page already shows the next project in the portfolio, with a photo, a name and a "View project" button, sequential navigation, built for someone comparing projects one by one without losing their place, with the "Book a meeting" button still visible in the menu throughout that navigation. In this demo, only Residência Âmbar has its own page, so the button still leads to it.
 
 ![Footer of an ALTIVA project page, showing the "Next project · 02 Casa Horizonte" card used to switch projects without returning to the list](/assets/altiva-proximo-projeto.png)
 
@@ -1902,18 +1902,18 @@ Switching projects doesn't require going back to the list: the bottom of every p
 
 The "Book a meeting" button stays fixed in the menu on every screen of the site and leads straight to the form, no scrolling required. The form splits into 4 short steps, with a progress bar at the top showing exactly how much is left:
 
-1. Property type — residence, beach house, penthouse or commercial;
+1. Property type: residence, beach house, penthouse or commercial;
 2. Size and city;
 3. Name and email;
 4. Review, to confirm the details before submitting.
 
-Each step asks only for the information that step needs, without repeating a question or asking for data that only matters later. On confirmation, a screen states this is a demonstration and no data is actually sent — necessary copy, since the whole site, the company, its clients and its projects, is a portfolio exercise, not a real firm.
+Each step asks only for the information that step needs, without repeating a question or asking for data that only matters later. On confirmation, a screen states this is a demonstration and no data is actually sent, necessary copy, since the whole site, the company, its clients and its projects, is a portfolio exercise, not a real firm.
 
 ![Step 1 of 4 in ALTIVA's "Book a meeting" form, asking for the property type](/assets/altiva-agendamento.png)
 
 ## How the screens connect
 
-The diagram below summarizes that path: from the opening screen, already carrying a summary of the process, to the booking confirmation, passing through the projects list and each project's detail screen — with the "Book a meeting" button reachable at any point, from any of these screens, without needing to have already opened a specific project.
+The diagram below summarizes that path: from the opening screen, already carrying a summary of the process, to the booking confirmation, passing through the projects list and each project's detail screen, with the "Book a meeting" button reachable at any point, from any of these screens, without needing to have already opened a specific project.
 
 ![Diagram of ALTIVA's screen flow: Home, Projects, Project and Booking, with the "Book a meeting" button reachable from any of them, ending at the confirmation screen](/assets/altiva-fluxo.svg)
 
@@ -1921,11 +1921,11 @@ The diagram below summarizes that path: from the opening screen, already carryin
 
 The full identity (palette, typography, logo and the structure of all 5 pages) was written down before any screen, and 15 design screens were designed and approved, desktop and mobile, before any production code. The Next.js and TypeScript implementation followed that visual reference closely, with a UX validation pass and a functionality QA pass before launch, plus two rounds of adjustments once the site was live.
 
-![Mobile version of ALTIVA's opening screen, with the residence photo and the two buttons stacked](/assets/altiva-mobile.png)
+![Mobile version of ALTIVA's opening screen, with the residence photo and the two buttons side by side](/assets/altiva-mobile.png)
 
 ## Next steps
 
-As a next step, it would be worth repeating this same identity-and-QA process for the 7 projects that don't yet have their own project page, and addressing accessibility points already mapped, like the running ticker still having no way to pause by keyboard or touch, only by mouse.`,
+As a next step, it would be worth repeating this same identity-and-QA process for the 7 projects that don't yet have their own project page, and addressing accessibility points already mapped, like the running ticker still having no on-screen way to pause it: today it only stays still with the "reduce motion" setting turned on.`,
       },
     },
     msiidf: {
@@ -2052,7 +2052,7 @@ It would also be important to review the interface's accessibility, document the
         problem:
           "Mobile e-sports games compete for attention in a matter of seconds: the landing page needs to communicate the game's proposition, create the desire to download it and present the character roster without overwhelming someone who's just discovering the product.\n\nThe challenge was structuring an experience that worked both for the competitive audience, interested in classes and playstyles, and for a more casual audience drawn in by the game's aesthetic and visual appeal.",
         solution:
-          "The solution was to organize the page into blocks with a single clear intent each: a hero with a prominent download CTA, a character selection ('soldiers') section with a name, class and identity line for each one, and supporting blocks highlighting the game's differentiators.\n\nThe character grid was designed to work as a catalog that's quick to scan — each card combines a portrait, a category (Sniper, Assassin, Tank, Support) and a short description, letting visitors explore the roster without leaving the page.",
+          "The solution was to organize the page into blocks with a single clear intent each: a hero with a prominent download CTA, a character selection ('soldiers') section with a name, class and identity line for each one, and supporting blocks highlighting the game's differentiators.\n\nThe character grid was designed to work as a catalog that's quick to scan: each card combines a portrait, a category (Sniper, Assassin, Tank, Support) and a short description, letting visitors explore the roster without leaving the page.",
         impact: [
           {
             value: "01",
@@ -2083,7 +2083,7 @@ The tone reference was competitive game marketing: direct messaging, a sense of 
 
 The page was split into blocks, each with a single intent. The hero presents the game's proposition and the main download CTA. Next, one section explains the game's narrative context, and another presents the character selection.
 
-Each supporting block reinforces a different differentiator — available platforms, community and repeated download prompts — keeping the conversion path always accessible, without relying on the visitor scrolling all the way down.
+Each supporting block reinforces a different differentiator (available platforms, community and repeated download prompts), keeping the conversion path always accessible, without relying on the visitor scrolling all the way down.
 
 ![FighterX project interface with a featured hero and character selection grid.](/assets/fighterx-screenshot.png)
 
@@ -2109,7 +2109,7 @@ It would also be worth documenting the visual system and turning the conceptual 
       },
     },
     "universal-streaming": {
-      name: "Universal — Music Streaming",
+      name: "Universal: Music Streaming",
       title: "Usability & Conversion",
       summary: "Mobile-first design with smart recommendations and flexible plans for every profile.",
       description:
@@ -2156,7 +2156,7 @@ The starting point was thinking mobile-first, since most music streaming consump
 
 The page was organized into short blocks, designed for the phone screen first. The hero presents the value proposition alongside a music player preview, followed by a section with the app's main features organized into cards.
 
-That order — value proposition, then features, then plans — gives the user context before asking for a subscription decision, instead of leading with pricing.
+That order (value proposition, then features, then plans) gives the user context before asking for a subscription decision, instead of leading with pricing.
 
 ![Universal project interface with a featured hero, features and plan comparison.](/assets/universal-screenshot.png)
 
